@@ -1,1 +1,96 @@
-Welcome to the hydrahive2.0 wiki!
+# 🐝 HydraHive-Handbuch
+
+Willkommen im Handbuch von **HydraHive**, dem selbst gehosteten KI-System mit persönlichem Assistenten, Projekten, Gedächtnis, Automationen und Modulen.
+
+> **Beta:** HydraHive ist noch in Entwicklung. Manche Seiten beschreiben einen älteren Stand, das steht dann unten auf der Seite. Vor Updates Daten sichern.
+
+**Neu hier?** Fang mit **[[Was ist HydraHive?|Was-ist-HydraHive]]** und **[[Erste Schritte|Erste-Schritte]]** an.
+**Installieren?** Die Anleitung für Linux, Windows (WSL2) und macOS steht in der [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md#schnellstart).
+**Fragen, Fehler, Wünsche?** Im Discord-Supportforum oder als [GitHub-Issue](https://github.com/hydrahive/hydrahive2.0/issues).
+
+Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert sie unter **Einstellungen → Module**. Fehlt dir eine Seite im Menü, ist das Modul wahrscheinlich nicht installiert oder für dich nicht freigegeben.
+
+
+
+## 🚀 Einstieg
+- [[🐝 Was ist HydraHive?|Was-ist-HydraHive]]
+- [[🧭 Erste Schritte|Erste-Schritte]]
+- [[🤖 Buddy – dein persönlicher Assistent|Buddy]]
+- [[🛠️ Werkstatt & Chat|Werkstatt-und-Chat]]
+- [[📁 Projekte|Projekte]]
+- [[📊 Dashboard|Dashboard]]
+- [[🆘 Hilfe-Assistent|Hilfe-Assistent]]
+
+## 🤖 Agenten & KI
+- [[🤖 Agenten|Agenten]]
+- [[🔌 LLM & Modelle|LLM-und-Modelle]]
+- [[🔧 Werkzeuge & MCP-Server|MCP-Server]]
+- [[📘 Skills|Skills]]
+- [[🧠 Gedächtnis|Gedaechtnis]]
+- [[⛏️ Datamining|Datamining]]
+- [[🧚 Zahnfee|Zahnfee]]
+- [[🗺️ Diagramme|Diagramme]]
+- [[🧪 Hydra-Labor|Hydra-Labor]]
+- [[🔬 Zerlege-Werkstatt|Zerlege-Werkstatt]]
+
+## 🔗 Verbinden & Automatisieren
+- [[📱 Kommunikation|Kommunikation]]
+- [[💬 Teamchat|Teamchat]]
+- [[🤵 Butler|Butler]]
+- [[🔐 Credentials|Credentials]]
+- [[🔒 Vault|Vault]]
+- [[🔑 Freigaben & Gruppen|Freigaben-und-Gruppen]]
+- [[🌐 Föderation|Foederation]]
+- [[🛡️ Discord-Serververwaltung|Discord-Serververwaltung]]
+- [[🏠 Home Assistant|Home-Assistant]]
+- [[🎙️ Voice|Voice]]
+- [[☎️ VoIP|VoIP]]
+- [[🔎 Websuche|Websuche]]
+
+## 🗂️ Organisieren & Alltag
+- [[✅ Aufgaben|Aufgaben]]
+- [[💡 Ideen|Ideen]]
+- [[📓 Notizbuch|Notizbuch]]
+- [[🎫 Tickets|Tickets]]
+- [[📬 Mailbox|Mailbox]]
+- [[✏️ Blueprint|Blueprint]]
+- [[💶 Haushaltsbuch|Haushaltsbuch]]
+- [[📈 Cryptoboard|Cryptoboard]]
+- [[🩺 Meine Akte|Meine-Akte]]
+
+## 🎨 Kreativ & Medien
+- [[🎬 Studio|Studio]]
+- [[🎨 Atelier|Atelier]]
+- [[✒️ Storyteller|Storyteller]]
+- [[✂️ Video-Editor|Video-Editor]]
+- [[🎵 Musik|Musik]]
+- [[📻 Radiostream|Radiostream]]
+- [[🎬 Mediacenter|Mediacenter]]
+- [[⬇️ Streaming-Downloader|Streaming]]
+
+## 🔎 Recherche
+- [[🔭 Deep Research|Deep-Research]]
+- [[🧅 OpenTor OSINT|OpenTor-OSINT]]
+
+## 🖥️ Server & Betrieb
+- [[⚙️ System|System]]
+- [[🧭 Admin-Cockpit|Admin-Cockpit]]
+- [[👥 Benutzer|Benutzer]]
+- [[🧩 Module, Plugins & Extensions|Module]]
+- [[🔌 Plugins|Plugins]]
+- [[📦 Extensions|Extensions]]
+- [[🖥️ Virtuelle Maschinen|VMs]]
+- [[📦 Container|Container]]
+- [[🖧 Compute-Nodes|Compute-Nodes]]
+- [[🧮 Compute-Jobs|Compute-Jobs]]
+- [[🗄️ Archiv & Sicherung|Archiv-und-Sicherung]]
+- [[💾 Archiver|Archiver]]
+- [[📡 Netzwerk|Netzwerk]]
+- [[🛡️ AI-Sicherheit|AI-Sicherheit]]
+- [[📺 TV-Werkstatt|TV-Werkstatt]]
+
+## 🎮 Freizeit & Eigenständiges
+- [[🎮 Minigames & Brettspiele|Spiele]]
+- [[🎮 Game Studio|Game-Studio]]
+- [[✨ Vibe|Vibe]]
+- [[🥽 HydraVR|HydraVR]]
