@@ -65,6 +65,7 @@
 
 **🖥️ Server & Betrieb**
 - [[System|System]]
+- [[Admin-Cockpit|Admin-Cockpit]]
 - [[Benutzer|Benutzer]]
 - [[Module, Plugins & Extensions|Module]]
 - [[Plugins|Plugins]]

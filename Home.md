@@ -76,6 +76,7 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 
 ## 🖥️ Server & Betrieb
 - [[⚙️ System|System]]
+- [[🧭 Admin-Cockpit|Admin-Cockpit]]
 - [[👥 Benutzer|Benutzer]]
 - [[🧩 Module, Plugins & Extensions|Module]]
 - [[🔌 Plugins|Plugins]]
