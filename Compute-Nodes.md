@@ -27,4 +27,4 @@ Ein wartender Node zeigt einen **Zertifikat-Fingerprint**. Vergleiche ihn mit de
 **Leeren** stoppt neue Platzierungen sanft. **Deaktivieren** pausiert den Node. **Widerrufen** macht die Node-Identität dauerhaft ungültig — das lässt sich nicht rückgängig machen.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/nodes.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/nodes.md`). Korrekturen bitte dort.*

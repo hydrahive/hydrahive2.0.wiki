@@ -24,4 +24,4 @@ HydraHive lässt sich auf vier Wegen erweitern. Sie unterscheiden sich darin, **
 **Extensions** führen Installationsskripte mit erhöhten Rechten aus. Installiere nur, was du kennst. Module und Plugins aus den offiziellen Hubs werden geprüft, laufen aber trotzdem mit den Rechten von HydraHive.
 
 ---
-*Quelle: [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md#module-versus-extensions) und HydraHive-Handbuch im Discord („Module, Plugins & Extensions“, „Themes“).*
+*Quelle: [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md#module-versus-extensions).*

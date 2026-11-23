@@ -70,4 +70,4 @@ Auf kleinen Displays erscheint die Navigation in einem rechten Drawer.
 Nutze pro größerem Vorhaben ein eigenes Projekt. So bleiben Workspace, Agent, Sessions, Git-Verlauf und Zugriffsrechte sauber getrennt.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/projects.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/projects.md`). Korrekturen bitte dort.*

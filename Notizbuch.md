@@ -1,38 +1,50 @@
 # 📓 Notizbuch
 
-## Was ist das?
+Das Notizbuch ist ein einfacher Platz für Texte und Gedanken: Ideen, Anleitungen, Listen.
+Du schreibst in Markdown und kannst dir die formatierte Fassung jederzeit ansehen.
+Deine Notizen sieht nur du.
 
-Das **Notizbuch** ist ein einfacher Ort für **Texte und Notizen** — Gedanken,
-Ideen, Anleitungen, To-do-Listen. Notizen unterstützen **Markdown** (Überschriften,
-Listen, Fettdruck) und lassen sich zwischen **Bearbeiten** und **Vorschau**
-umschalten.
+## So startest du
 
-## Schritt-für-Schritt
+1. Ein Admin installiert das Modul unter **Module** mit **Installieren**.
+2. Öffne das **Notizbuch** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Schreibbüro**).
+3. Klicke auf **Neue Notiz**. Die Notiz erscheint sofort links in der Liste, zunächst als **Unbenannt**.
+4. Gib oben einen **Titel** ein und schreib darunter deinen Text.
+5. Klicke auf **Speichern**.
 
-1. **Neue Notiz** klicken.
-2. Titel und Inhalt schreiben (Markdown erlaubt).
-3. **Speichern**.
-4. Mit **Vorschau** siehst du die formatierte Fassung, mit **Bearbeiten** gehst du
-   zurück zum Text.
-5. Nicht mehr benötigte Notizen **löschen**.
+## Was du damit machen kannst
 
-## Typische Fragen
+### Notizliste
+Links stehen alle deine Notizen, die zuletzt geänderte steht oben. Ein Klick öffnet die Notiz.
+Notizen ohne Titel heißen **Unbenannt**. Hast du noch keine, steht dort **Noch keine Notizen**.
 
-- **„Noch keine Notizen"** — Ganz normal am Anfang; leg mit **Neue Notiz** los.
-- **„Meine Formatierung wird nicht angezeigt"** — Im **Vorschau**-Modus schauen;
-  im Bearbeiten-Modus siehst du den rohen Markdown-Text.
+### Schreiben
+Rechts bearbeitest du die geöffnete Notiz: oben das Feld **Titel**, darunter das Textfeld für den Inhalt.
+Im Inhalt kannst du Markdown nutzen, zum Beispiel `#` für Überschriften, `-` für Listen und `**fett**` für Fettdruck.
 
-## Tipps
+### Vorschau und Bearbeiten
+Mit **Vorschau** siehst du den Text formatiert. Mit **Bearbeiten** kommst du zurück zum Rohtext.
 
-- **Markdown nutzen**: `#` für Überschriften, `-` für Listen, `- [ ]` für
-  Checkboxen.
-- **Ein Thema pro Notiz** — leichter wiederzufinden als eine Riesen-Notiz.
+### Speichern
+Änderungen werden erst mit **Speichern** übernommen. Danach rückt die Notiz in der Liste nach oben.
 
-## Abgrenzung
+### Löschen
+**Löschen** entfernt die geöffnete Notiz.
 
-- **Notizbuch** — dauerhafte, betitelte Notizen für dich.
-- **Ideen** — einzelne Ideen mit Status und Projekt; der Agent kann sie lesen und anmerken.
-- **Meine Akte** — strukturierte Gesundheitsdaten (kein Freitext-Notizbuch).
+## Gut zu wissen
+
+- Privat: Jede Notiz gehört der Person, die sie angelegt hat. Andere Nutzer sehen sie nicht.
+- Kein automatisches Speichern: Wechselst du zu einer anderen Notiz, ohne vorher zu speichern, ist die Änderung weg.
+- Löschen ohne Rückfrage: Ein Klick auf **Löschen** entfernt die Notiz sofort. Einen Papierkorb gibt es nicht.
+- Einfaches Markdown: Überschriften, Listen, Fett- und Kursivdruck, Links und Code werden dargestellt.
+  Abhak-Kästchen (`- [ ]`) und Tabellen werden nicht als solche angezeigt.
+  HTML im Text wird nicht ausgeführt.
+- Keine Suche: Notizen findest du über ihren Titel in der Liste. Ein Thema pro Notiz mit klarem Titel hilft.
+- Größe: Der Titel darf bis zu 500 Zeichen lang sein, der Inhalt bis zu einer Million Zeichen.
+- Buddy und Agenten haben keinen Zugriff auf das Notizbuch. Es gibt dafür keine Werkzeuge.
+- **Hilfe** oben neben **Neue Notiz** öffnet diesen Artikel.
+
+*Stand: Notizbuch 1.1.2, 22.11.2026*
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/notizbuch.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Modul-Repo `notizbuch/frontend/help/de/notizbuch.md`). Korrekturen bitte dort.*

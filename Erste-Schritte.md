@@ -94,4 +94,4 @@ Viel Erfolg — und keine Sorge, du musst nicht alles auf einmal können. Fang m
 Buddy an.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/onboarding.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/onboarding.md`). Korrekturen bitte dort.*

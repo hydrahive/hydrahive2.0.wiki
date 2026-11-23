@@ -76,4 +76,4 @@ wann passiert ist.
 - **Aufräumen erlaubt**: veraltete Einträge zu löschen hält den Agenten fokussiert.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/memory.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/memory.md`). Korrekturen bitte dort.*

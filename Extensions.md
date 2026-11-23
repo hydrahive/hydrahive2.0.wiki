@@ -45,4 +45,4 @@ laufen als eigener Dienst, entweder **nativ** auf dem Server oder in **Docker**.
 - **Nur bei Bedarf installieren** — jeder laufende Dienst braucht Ressourcen.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/extensions.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/extensions.md`). Korrekturen bitte dort.*

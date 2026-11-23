@@ -84,4 +84,4 @@ eigenes Betriebssystem, eigenes Netzwerk — komplett getrennt vom Host.
   keinen Schaden nimmt.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/vms.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/vms.md`). Korrekturen bitte dort.*

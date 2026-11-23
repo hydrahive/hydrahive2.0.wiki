@@ -20,4 +20,4 @@ Das Job-Detail zeigt eine lückenlose **Ereignis-Timeline** (Einreihung, Lease, 
 Ein Job kann nur in serverseitig erlaubten Zuständen abgebrochen werden. Bereits laufende, nicht idempotente Operationen werden **nicht** blind zurückgerollt.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/jobs.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/jobs.md`). Korrekturen bitte dort.*

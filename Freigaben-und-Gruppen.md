@@ -50,4 +50,4 @@ Die Änderung wirkt sofort, ohne Neustart.
 - Unter **Profil → Meine Freigaben** sieht jeder Nutzer, was er darf.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/access.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/access.md`). Korrekturen bitte dort.*

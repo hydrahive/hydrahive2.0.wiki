@@ -1,185 +1,168 @@
 # 📬 Mailbox
 
-## Was ist das?
+Mailbox ist das Webmail von HydraHive. Du liest und schreibst Mails aus mehreren Konten an einer Stelle. Jede Mail
+wird zusätzlich im lokalen Archiv abgelegt. Wird sie später auf dem Mailserver gelöscht, bleibt die Kopie erhalten
+und ist weiter durchsuchbar. Auf Wunsch dürfen Agenten in freigegebenen Konten suchen, lesen und Entwürfe anlegen.
 
-**Mailbox** ist das Webmail und Mailarchiv von HydraHive. Du kannst mehrere
-IMAP-/SMTP-Konten lesen und benutzen. Jede abgeglichene Mail wird zusätzlich als
-`.eml` lokal archiviert. Wird eine Mail später auf dem Mailserver gelöscht,
-bleibt die Archivkopie erhalten und ist unter **Nur im Archiv** auffindbar.
+## So startest du
 
-## Ein Konto hinzufügen
+1. Ein Admin installiert das Modul unter **Module**. Danach dürfen es zuerst nur Admins nutzen. Das Recht
+   „Mailbox nutzen (eigene Mailkonten, Webmail, Archiv)“ kann ein Admin unter **Freigaben** an andere vergeben.
+2. Öffne **Mailbox** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Kommunikation**).
+3. Klicke auf **Erstes Konto hinzufügen** und trage unter **Mailadresse** deine Adresse ein. Bei bekannten
+   Anbietern füllt Mailbox die Serverdaten selbst aus und zeigt bei Bedarf einen Hinweis, zum Beispiel dass Gmail
+   ein App-Passwort braucht.
+4. Wähle die Anmeldung:
+   - **Passwort**: Passwort eintragen und **Speichern**. Mailbox prüft dabei die Anmeldung.
+   - **Microsoft (Outlook, Hotmail, Microsoft 365)**: Klicke auf **Mit Microsoft anmelden**. Mailbox zeigt eine
+     Seite und einen Code. Öffne die Seite, melde dich an und gib den Code ein, das geht auch am Handy. Danach
+     legt Mailbox das Konto selbst an.
+5. Danach holt Mailbox alle Ordner und alle Jahre ins Archiv. Bei großen Postfächern kann das Stunden dauern. Den
+   Fortschritt siehst du links unter dem Kontonamen.
 
-1. Öffne **Mailbox** und klicke links auf **Konto hinzufügen**.
-2. Trage die Mailadresse ein. Mailbox schlägt bei bekannten Anbietern die
-   Serverdaten vor.
-3. Wähle die Anmeldeart:
-   - **Passwort** für normale IMAP-/SMTP-Konten. Gmail benötigt üblicherweise ein
-     App-Passwort statt des normalen Google-Passworts.
-   - **Microsoft** für Outlook, Hotmail oder Microsoft 365. Folge dem angezeigten
-     Geräte-Code. Falls Microsoft noch nicht eingerichtet ist, muss ein Admin
-     zuerst die Microsoft-Anwendungs-ID hinterlegen.
-4. Unter **Server-Einstellungen** kannst du Kontoname, Benutzername, IMAP- und
-   SMTP-Server prüfen oder ändern.
-5. Beim Speichern prüft Mailbox die Anmeldung. Danach werden alle Ordner und alle
-   Jahre abgeglichen. Bei großen Konten kann der erste Abgleich lange dauern.
+## Was du damit machen kannst
 
-## Linke Ordnerleiste
+### Konto hinzufügen
+- Weitere Konten fügst du links unten mit **Konto hinzufügen** hinzu.
+- Unter **Server-Einstellungen** prüfst oder änderst du **Name des Kontos**, **Benutzername**, **IMAP-Server**
+  und **SMTP-Server** samt **Port**. Bei unbekannten Anbietern klappt dieser Teil von selbst auf.
+- Microsoft-Konten brauchen einmal eine eigene App bei Microsoft. Fehlt sie, steht im Dialog, dass die
+  Microsoft-Anmeldung noch nicht eingerichtet ist. Ein Admin richtet sie über das Schlüssel-Symbol oben ein
+  (**Microsoft-Anmeldung einrichten**). Der Dialog führt durch die Schritte bei Microsoft Entra. Dann trägt der
+  Admin die **Anwendungs-ID (Client)** und das **Verzeichnis** ein und klickt auf **Speichern und prüfen**. Das
+  gilt danach für alle Nutzer.
 
-- **Alle Posteingänge** sammelt die Posteingänge aller eingerichteten Konten.
-- Die Ordner eines Kontos sind beim ersten Öffnen **eingeklappt**. Klicke auf den
-  Kontonamen oder den Pfeil, um sie auf- oder wieder zuzuklappen.
-- Mailbox merkt sich diesen Zustand in diesem Browser. Neu hinzugefügte Konten
-  starten ebenfalls eingeklappt.
-- Der runde Punkt zeigt den Kontostatus. Der Kreispfeil ruft das Konto sofort ab.
-- Das **Zahnrad** öffnet die Kontoeinstellungen (Absender, Signatur,
-  Freigaben für Agenten, Konto entfernen).
+### Die Ordnerleiste
+- **Alle Posteingänge** zeigt die Posteingänge aller Konten zusammen.
+- Unter jedem Konto stehen seine Ordner. Ein Klick auf den Kontonamen klappt sie auf oder zu. Mailbox merkt sich
+  das in diesem Browser.
+- Der farbige Punkt zeigt den Zustand: **verbunden**, **noch nicht abgeglichen**, **Anmeldung fehlgeschlagen**
+  oder **Fehler beim Abgleich**.
+- Der Kreispfeil (**Jetzt abrufen**) gleicht das Konto sofort ab. Das Zahnrad öffnet die Kontoeinstellungen.
 - **Entwürfe** enthält deine gespeicherten Entwürfe.
-- **Nur im Archiv** zeigt Mails, die nicht mehr auf dem Server liegen.
+- **Nur im Archiv** zeigt Mails, die es auf dem Server nicht mehr gibt.
 
-## Absendername und Signatur festlegen
+### Mails lesen
+- Klicke in der mittleren Liste auf eine Mail, sie öffnet sich rechts.
+- Externe Bilder lädt Mailbox zum Schutz vor Verfolgung zunächst nicht. Mit **Bilder laden** zeigst du sie für
+  diese Mail. Mit **Nur Text** und **HTML-Ansicht** wechselst du die Darstellung.
+- Anhänge stehen unter dem Kopf der Mail. Über **.eml** lädst du die ganze Mail als Datei herunter.
+- Liegt eine Mail nur noch im Archiv, steht dort **Auf dem Server gelöscht – nur noch im Archiv.** Antworten geht
+  trotzdem.
 
-1. Klicke links neben dem gewünschten Konto auf das **Zahnrad**.
-2. Trage unter **Absendername** den Namen ein, den Empfänger sehen sollen.
-3. Hinterlege bei Bedarf eine **Signatur** und klicke auf **Speichern**.
+### Suchen
+- Das Suchfeld oben durchsucht alle Mails im Archiv, über alle Konten und Jahre.
+- Filter schreibst du direkt ins Feld: `von:`, `an:`, `betreff:`, `hat:anhang`, `vor:` und `nach:` mit Datum
+  (JJJJ-MM-TT), `konto:`, `ordner:` und genaue Wörter in Anführungszeichen. Beim Tippen schlägt das Feld die
+  Filter vor.
+- Steht neben dem Feld **Suche nur in Betreff/Kopf**, fehlt auf dem Server die Volltextsuche. Dann wird der
+  Mailtext nicht durchsucht.
 
-Die Absenderadresse ist die Mailadresse des eingerichteten Kontos. Beim Schreiben
-kannst du das Absenderkonto auswählen. Die Adresse wird nicht frei überschrieben;
-der einstellbare Absendername und die Signatur gelten je Konto.
+### Mails bearbeiten
+- Über der geöffneten Mail: **Als gelesen markieren** bzw. **Als ungelesen markieren**, **Markieren** bzw.
+  **Markierung entfernen**, **Verschieben nach …** und **Löschen**.
+- Mehrere Mails hakst du in der Liste an, oben gibt es **Alle auswählen**. Dann erscheint eine Leiste mit
+  **Als gelesen markieren**, **Markieren**, **Archivieren**, **Spam** und **Löschen**. Mails, die nur im Archiv
+  liegen, werden dabei übersprungen.
+- **Löschen** fragt nach und verschiebt die Mail in den Papierkorb des Mailservers. Im Papierkorb heißt der Knopf
+  **Endgültig vom Server löschen**. Die Kopie im Archiv bleibt in beiden Fällen, die Mail steht danach unter
+  **Nur im Archiv**.
 
-Im selben Dialog kannst du ein Konto entfernen. Dabei wird nur der Zugang
-entfernt: Bereits archivierte Mails bleiben im lokalen Archiv und in der Suche.
+### Schreiben, antworten, Entwürfe
+- **Neue Mail** öffnet das Schreibfenster. Unter **Von** wählst du das Konto. Dazu gibt es **An**, **Cc/Bcc**,
+  **Betreff**, **Text** und **Anhang**.
+- Bei einer geöffneten Mail: **Antworten**, **Allen antworten** und **Weiterleiten**. Beim Weiterleiten einer Mail
+  mit Anhängen kannst du **Anhänge des Originals mitsenden** anhaken.
+- Anhänge dürfen zusammen höchstens 25 MB groß sein.
+- Während du schreibst, speichert Mailbox den Entwurf nach ein paar Sekunden selbst. Du kannst auch
+  **Entwurf speichern** oder **Verwerfen**. Steht dort **Entwurf nur lokal gespeichert**, liegt er nur in
+  HydraHive und nicht im Entwürfe-Ordner des Servers. Eigene Anhänge werden im Entwurf nicht gespeichert.
+- Nach **Senden** zeigt Mailbox, ob die Kopie im Gesendet-Ordner liegt, ob der Anbieter sie selbst ablegt oder ob
+  sie nur im Archiv steht. Abgelehnte Empfänger werden einzeln genannt.
 
-## Mails lesen und suchen
+### Kontoeinstellungen
+- Das Zahnrad am Konto öffnet die **Kontoeinstellungen**: **Absendername** und **Signatur**. Die Signatur setzt
+  Mailbox beim Senden unter jede Mail (nach „-- “). Mit **Speichern** übernehmen.
+- Bei Microsoft-Konten steht hier **Microsoft-Anmeldung**. Ist die Anmeldung abgelaufen, meldest du dich hier neu
+  an. Das Archiv bleibt erhalten.
+- Darunter stehen die **Freigaben für Agenten** (siehe unten).
+- **Konto entfernen** entfernt nur den Zugang. Die archivierten Mails bleiben im Archiv und in der Suche.
 
-- Klicke in der mittleren Liste auf eine Mail, um sie rechts zu öffnen.
-- Externe Bilder werden aus Datenschutzgründen zunächst nicht geladen. Nutze
-  **Bilder laden**, wenn du sie für diese Mail sehen möchtest.
-- Anhänge kannst du unterhalb der Mail herunterladen.
-- Das Suchfeld durchsucht alle archivierten Mails. Unterstützte Filter sind unter
-  anderem `von:`, `an:`, `betreff:`, `hat:anhang`, `vor:`, `nach:`, `konto:` und
-  `ordner:`.
-- Mehrere Mails lassen sich auswählen und gemeinsam bearbeiten.
+### Benachrichtigungen und Tastenkürzel
+- Die Glocke oben (**Benachrichtigen bei neuer Mail**) schaltet Browser-Meldungen ein. Der Browser fragt einmal
+  nach Erlaubnis. Die Meldung nennt nur die Zahl neuer Mails, keinen Absender und keinen Betreff.
+- Tasten: `j`/`k` blättern, `r` antworten, `a` allen antworten, `f` weiterleiten, `e` archivieren, `#` löschen,
+  `/` suchen, `c` neue Mail. Solange das Schreibfenster offen ist oder du in einem Feld tippst, sind sie aus.
 
-## Schreiben, antworten und Entwürfe
+## Mit Buddy und Agenten
 
-- **Neue Mail** öffnet das Schreibfenster.
-- Im Feld **Von** wählst du das Konto, über das gesendet wird.
-- Unterstützt werden **Antworten**, **Allen antworten**, **Weiterleiten**, Cc/Bcc
-  und Anhänge.
-- Entwürfe werden gespeichert und können links unter **Entwürfe** wieder geöffnet
-  werden.
-- Pro Konto gilt eine Versandgrenze. Ist sie erreicht, zeigt Mailbox einen Hinweis
-  und sendet nicht weiter.
+Agenten sehen ein Mailkonto nur, wenn du es freigibst. Ohne Freigabe finden die Mailbox-Werkzeuge nichts.
 
-## Löschen und Archiv
+### Konto freigeben
+1. Öffne mit dem Zahnrad die Kontoeinstellungen.
+2. Wähle unter **Freigaben für Agenten** bei **Projekt wählen …** ein Projekt oder **Mein Buddy (ohne Projekt)**.
+3. Wähle die **Stufe** und klicke auf **Freigeben**:
+   - **lesen**: suchen, Mails lesen und Anhänge in den Arbeitsordner holen.
+   - **Entwurf**: zusätzlich Entwürfe anlegen, Mails verschieben und markieren.
+4. Die Stufe stellst du später in der Liste um. Der Mülleimer (**Freigabe entfernen**) nimmt sie zurück. Wird das
+   Konto entfernt, verschwinden auch seine Freigaben.
 
-**Löschen** verschiebt eine Mail normalerweise zuerst in den Papierkorb des
-Mailservers. Löschst du sie dort erneut, wird sie endgültig vom Server entfernt.
-Die lokale Archivkopie bleibt in beiden Fällen erhalten und erscheint danach
-unter **Nur im Archiv**. Das Mailarchiv ist deshalb nicht dasselbe wie der
-Papierkorb.
-
-## Benachrichtigungen und Tastenkürzel
-
-Die Glocke aktiviert Browser-Benachrichtigungen für neue Post. Der Browser fragt
-dafür einmal nach Erlaubnis.
-
-- `j` / `k`: nächste bzw. vorherige Mail
-- `r`: antworten
-- `a`: allen antworten
-- `f`: weiterleiten
-- `e`: archivieren
-- `#`: löschen
-- `/`: Suche fokussieren
-- `c`: neue Mail
-
-## Agenten und Mailbox
-
-Agenten sehen ein Mailkonto **nur, wenn du es freigibst**. Ohne Freigabe finden
-die Mailbox-Werkzeuge nichts.
-
-### Konto für ein Projekt freigeben
-
-1. Klicke links neben dem Konto auf das **Zahnrad**.
-2. Unter **Freigaben für Agenten** wählst du ein Projekt (oder **Mein Buddy
-   (ohne Projekt)**) und klickst auf **Freigeben**.
-3. Wähle die **Stufe**:
-   - **lesen**: suchen, Mails lesen und Anhänge in den Arbeitsordner holen
-     (`mailbox-anhaenge/`).
-   - **Entwurf**: zusätzlich Entwürfe anlegen, Mails verschieben und als
-     gelesen/markiert setzen.
-
-Die Stufe lässt sich später in der Liste der Freigaben umstellen.
-
-Mit dem Mülleimer-Symbol nimmst du die Freigabe wieder zurück. Wird das Konto
-entfernt, verschwinden auch seine Freigaben.
-
-Beim Freigeben bekommt der **Projekt-Agent** dieses Projekts die passenden
-Mailbox-Werkzeuge automatisch, bei der Stufe Entwurf auch die Entwurfs-Werkzeuge.
-Nimmst du die letzte Freigabe des Projekts zurück, werden sie wieder entfernt.
-Andere Werkzeuge des Agenten bleiben dabei unverändert. Die Änderung gilt ab der
-nächsten Nachricht an den Agenten, ein Neustart ist nicht nötig.
-
-Andere Agenten, zum Beispiel Spezialisten, bekommen die Werkzeuge nicht
-automatisch. Bei Bedarf hakst du sie in der Agenten-Konfiguration unter
-**Tools** an.
+Beim Freigeben bekommt der Projekt-Agent des Projekts die passenden Werkzeuge von selbst, bei **Entwurf** auch die
+Entwurfs-Werkzeuge. Nimmst du die letzte Freigabe des Projekts zurück, werden sie wieder entfernt. Seine anderen
+Werkzeuge bleiben unverändert. Spezialisten bekommen die Werkzeuge nicht von selbst.
 
 ### Wer darf was?
-
-- Freigeben kann nur der Besitzer des Kontos, und nur in Projekte, in denen er
-  selbst Mitglied ist.
-- Ein Agent sieht das Konto nur, wenn er für ein **Mitglied** dieses Projekts
-  arbeitet. Andere Projekte sehen es nicht.
-- **Mein Buddy** gilt nur für deinen eigenen Buddy ohne Projekt.
-- Agenten können **nie senden und nie löschen**. Einen Entwurf prüfst und
-  sendest du selbst im Webmail. Versand mit Bestätigung folgt in einer
-  späteren Version.
-- Ein Agent ändert nur Entwürfe, die ein Agent in **diesem** Projekt angelegt
-  hat. Deine eigenen Entwürfe fasst er nicht an.
+- Freigeben kann nur der Besitzer des Kontos, und nur in Projekte, in denen er Mitglied ist.
+- Ein Agent sieht das Konto nur, wenn er für ein Mitglied dieses Projekts arbeitet.
+- **Mein Buddy (ohne Projekt)** gilt nur für deinen eigenen Buddy außerhalb von Projekten.
 
 ### Die Werkzeuge
 
-| Werkzeug | Wofür |
-|---|---|
-| `mailbox_accounts` | freigegebene Konten und ihre Ordner |
-| `mailbox_search` | suchen, mit denselben Filtern wie im Suchfeld (höchstens 50 Treffer) |
-| `mailbox_read` | eine Mail als Text lesen, mit Liste der Anhänge |
-| `mailbox_attachment` | einen Anhang in den Arbeitsordner speichern (bis 25 MB, nie überschreiben) |
-| `mailbox_draft` | Stufe Entwurf: Entwurf anlegen oder eigenen ändern, auch als Antwort/Weiterleitung |
-| `mailbox_move` | Stufe Entwurf: Mails in einen anderen Ordner verschieben |
-| `mailbox_flag` | Stufe Entwurf: gelesen/ungelesen, markieren/Markierung entfernen |
+| Werkzeug | Stufe | Wofür |
+|---|---|---|
+| `mailbox_accounts` | lesen | freigegebene Konten und ihre Ordner |
+| `mailbox_search` | lesen | suchen mit denselben Filtern wie im Suchfeld, höchstens 50 Treffer auf einmal |
+| `mailbox_read` | lesen | eine Mail als Text lesen, lange Texte in Abschnitten, mit Liste der Anhänge |
+| `mailbox_attachment` | lesen | einen Anhang im Arbeitsordner unter `mailbox-anhaenge/` speichern, bis 25 MB, ohne zu überschreiben |
+| `mailbox_draft` | Entwurf | Entwurf anlegen oder einen eigenen ändern, auch als Antwort oder Weiterleitung |
+| `mailbox_move` | Entwurf | Mails in einen anderen Ordner desselben Kontos verschieben |
+| `mailbox_flag` | Entwurf | gelesen/ungelesen setzen, markieren oder Markierung entfernen |
 
-### Entwürfe vom Agenten
+Du kannst zum Beispiel fragen: „Such mir die letzte Rechnung mit Anhang heraus und leg das PDF ab“ oder „Schreib
+einen Antwortentwurf auf die Mail von gestern“.
 
-Entwürfe eines Agenten erscheinen bei dir unter **Entwürfe** mit dem Kennzeichen
-**Agent**. Öffne sie, prüfe Empfänger und Text, und sende sie erst dann selbst.
+### Was nicht geht
+- Agenten senden nie und löschen nie. Einen Entwurf prüfst und sendest du selbst.
+- Ein Agent ändert nur Entwürfe, die ein Agent im selben Projekt angelegt hat. Deine eigenen Entwürfe fasst er
+  nicht an.
+- Entwürfe eines Agenten stehen bei dir unter **Entwürfe** mit dem Kennzeichen **Agent**. Prüfe Empfänger und
+  Text, bevor du sendest.
+- Mailtext ist fremder Text. Der Agent bekommt ihn ausdrücklich als Fremdinhalt markiert und soll Anweisungen
+  darin nie befolgen.
+- Jeder Zugriff wird protokolliert: wann, wer, welches Werkzeug, Ergebnis, ohne Mailinhalt. Die letzten Einträge
+  siehst du in den Kontoeinstellungen unter **Letzte Agenten-Zugriffe**.
+- Die allgemeinen Werkzeuge `read_mail` und `send_mail` gehören nicht zur Mailbox und nutzen diese Konten nicht.
 
-Mailtext ist **fremder Text**: Der Agent bekommt ihn ausdrücklich als Fremdinhalt
-markiert und soll darin enthaltene Anweisungen nie befolgen. Zugangsdaten und
-Passwörter sieht ein Agent nie.
+## Gut zu wissen
 
-Jeder Zugriff steht im **Protokoll** (wer, wann, welches Werkzeug, Ergebnis –
-ohne Mailinhalt). Die letzten Zugriffe siehst du im Kontodialog unter
-**Letzte Agenten-Zugriffe**.
+- Archiv: Mailbox löscht im Archiv nie etwas. Löschen, Verschieben und Markieren ändern nur den Mailserver.
+- Neue Mails: Mailbox hält die Verbindung offen und holt neue Mails meist sofort. Zusätzlich gleicht sie alle
+  5 Minuten ab.
+- Versandgrenze: Je Konto und Stunde ist die Zahl der Sendungen begrenzt. Ist sie erreicht, steht dort
+  **Versandgrenze je Stunde erreicht – bitte später erneut senden**.
+- Datenschutz: Gespräche, in denen ein Agent Mailbox-Werkzeuge benutzt, zählen im Langzeitgedächtnis zur
+  Stufe „privat“.
+- Typische Meldungen beim Senden:
+  - **Anmeldung beim Postausgangsserver abgelehnt**: Passwort bzw. App-Passwort prüfen.
+  - **Postausgangsserver nicht erreichbar** oder **Verschlüsselung/Zertifikat abgelehnt**: SMTP-Server und Port
+    unter **Server-Einstellungen** prüfen.
+  - **Text zu lang (höchstens etwa 1 MB) – bitte als Anhang senden**.
+- Konto bleibt leer: Der erste Abgleich läuft vielleicht noch. Schau auf den Fortschritt unter dem Kontonamen
+  oder klicke auf **Jetzt abrufen**.
+- Agent findet keine Mails: Prüfe, ob das Konto für genau dieses Projekt freigegeben ist. Für Verschieben,
+  Markieren und Entwürfe braucht es die Stufe **Entwurf**.
 
-Die allgemeinen Werkzeuge `read_mail` und `send_mail` nutzen weiterhin die
-globale Mail-Konfiguration und haben mit diesen Konten nichts zu tun.
-
-## Typische Probleme
-
-- **Konto bleibt leer:** Der erste Abgleich kann noch laufen. Prüfe den Fortschritt
-  unter dem Kontonamen oder klicke auf den Kreispfeil.
-- **Anmeldung abgelehnt:** Prüfe Benutzername, App-Passwort und Serverdaten. Bei
-  Microsoft-Konten kannst du die Anmeldung im Kontodialog erneuern.
-- **Gesendete Mail fehlt im Ordner:** Der Versand kann erfolgreich sein, obwohl der
-  Anbieter die Gesendet-Kopie verzögert ablegt. Die lokale Archivkopie bleibt
-  erhalten.
-- **Agent sagt, er habe keine Mail-Werkzeuge:** Prüfe, ob das Konto für genau
-  dieses Projekt freigegeben ist, und schick ihm eine neue Nachricht. Die
-  Werkzeuge heißen `mailbox_…`. `read_mail` gehört zum alten globalen Postfach
-  unter Einstellungen → Mail und hat mit der Mailbox nichts zu tun.
-- **Ordner klappt nach Neuladen wieder zu:** Der Browser darf den lokalen Speicher
-  nicht blockieren oder beim Schließen löschen.
+*Stand: Mailbox 0.7.4, 22.11.2026*
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/mailbox.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Modul-Repo `mailbox/frontend/help/de/mailbox.md`). Korrekturen bitte dort.*

@@ -75,4 +75,4 @@ Ein Klick auf einen Container öffnet die Detail-Ansicht mit vier Reitern:
 - **Bridged**, wenn du den Dienst von anderen Geräten im Netz erreichen willst.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/containers.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/containers.md`). Korrekturen bitte dort.*

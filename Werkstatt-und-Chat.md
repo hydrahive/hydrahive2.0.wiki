@@ -67,4 +67,4 @@ Während der Agent streamt: **Stop**-Quadrat (rot) statt Send-Button. Klick → 
 - **Project-Agent für Code-Arbeit**: nutzt die Workspace-Isolation. Der Agent "sieht" nur Dateien im Projekt-Workspace.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/chat.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/chat.md`). Korrekturen bitte dort.*

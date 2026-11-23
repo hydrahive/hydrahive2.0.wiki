@@ -73,4 +73,4 @@ Ohne passenden Credential bekäme der Agent nur „401 Unauthorized" oder eine L
 - **Trennung Credentials vs. LLM-Keys**: Hier geht es um Zugänge zu **externen Diensten**. Die Schlüssel für die KI-Modelle selbst liegen unter **LLM-Konfiguration**, nicht hier.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/credentials.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/credentials.md`). Korrekturen bitte dort.*

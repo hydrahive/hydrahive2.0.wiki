@@ -71,4 +71,4 @@ Status **Mirror aktiv**.
 - **Token-Statistik regelmäßig prüfen**, wenn du Kosten im Blick behalten willst.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/datamining.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/datamining.md`). Korrekturen bitte dort.*

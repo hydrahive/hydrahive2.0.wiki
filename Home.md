@@ -2,15 +2,14 @@
 
 Willkommen im Handbuch von **HydraHive**, dem selbst gehosteten KI-System mit persönlichem Assistenten, Projekten, Gedächtnis, Automationen und Modulen.
 
-> **Beta:** HydraHive ist noch in Entwicklung. Manche Seiten beschreiben einen älteren Stand, das steht dann unten auf der Seite. Vor Updates Daten sichern.
+> **Beta:** HydraHive ist noch in Entwicklung. Jede Seite nennt unten ihren Stand. Vor Updates Daten sichern.
 
 **Neu hier?** Fang mit **[[Was ist HydraHive?|Was-ist-HydraHive]]** und **[[Erste Schritte|Erste-Schritte]]** an.
 **Installieren?** Die Anleitung für Linux, Windows (WSL2) und macOS steht in der [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md#schnellstart).
+📄 **Das ganze Handbuch als PDF:** [HydraHive-Handbuch.pdf](https://github.com/hydrahive/hydrahive2.0/releases/download/handbuch/HydraHive-Handbuch.pdf) (wird automatisch mit dem Wiki aktualisiert).
 **Fragen, Fehler, Wünsche?** Im Discord-Supportforum oder als [GitHub-Issue](https://github.com/hydrahive/hydrahive2.0/issues).
 
 Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert sie unter **Einstellungen → Module**. Fehlt dir eine Seite im Menü, ist das Modul wahrscheinlich nicht installiert oder für dich nicht freigegeben.
-
-
 
 ## 🚀 Einstieg
 - [[🐝 Was ist HydraHive?|Was-ist-HydraHive]]
@@ -38,14 +37,11 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 - [[💬 Teamchat|Teamchat]]
 - [[🤵 Butler|Butler]]
 - [[🔐 Credentials|Credentials]]
-- [[🔒 Vault|Vault]]
 - [[🔑 Freigaben & Gruppen|Freigaben-und-Gruppen]]
 - [[🌐 Föderation|Foederation]]
-- [[🛡️ Discord-Serververwaltung|Discord-Serververwaltung]]
 - [[🏠 Home Assistant|Home-Assistant]]
 - [[🎙️ Voice|Voice]]
 - [[☎️ VoIP|VoIP]]
-- [[🔎 Websuche|Websuche]]
 
 ## 🗂️ Organisieren & Alltag
 - [[✅ Aufgaben|Aufgaben]]
@@ -57,15 +53,18 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 - [[💶 Haushaltsbuch|Haushaltsbuch]]
 - [[📈 Cryptoboard|Cryptoboard]]
 - [[🩺 Meine Akte|Meine-Akte]]
+- [[⚖️ Rechtsberatung|Rechtsberatung]]
 
 ## 🎨 Kreativ & Medien
 - [[🎬 Studio|Studio]]
 - [[🎨 Atelier|Atelier]]
 - [[✒️ Storyteller|Storyteller]]
 - [[✂️ Video-Editor|Video-Editor]]
-- [[🎵 Musik|Musik]]
+- [[🎚️ Tonstudio|Tonstudio]]
+- [[🎵 Mediaplayer|Musik]]
 - [[📻 Radiostream|Radiostream]]
 - [[🎬 Mediacenter|Mediacenter]]
+- [[🖼️ Vitrine|Vitrine]]
 - [[⬇️ Streaming-Downloader|Streaming]]
 
 ## 🔎 Recherche
@@ -74,7 +73,6 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 
 ## 🖥️ Server & Betrieb
 - [[⚙️ System|System]]
-- [[🧭 Admin-Cockpit|Admin-Cockpit]]
 - [[👥 Benutzer|Benutzer]]
 - [[🧩 Module, Plugins & Extensions|Module]]
 - [[🔌 Plugins|Plugins]]
@@ -83,14 +81,15 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 - [[📦 Container|Container]]
 - [[🖧 Compute-Nodes|Compute-Nodes]]
 - [[🧮 Compute-Jobs|Compute-Jobs]]
-- [[🗄️ Archiv & Sicherung|Archiv-und-Sicherung]]
 - [[💾 Archiver|Archiver]]
 - [[📡 Netzwerk|Netzwerk]]
 - [[🛡️ AI-Sicherheit|AI-Sicherheit]]
+- [[⛏️ Mining|Mining]]
 - [[📺 TV-Werkstatt|TV-Werkstatt]]
 
 ## 🎮 Freizeit & Eigenständiges
-- [[🎮 Minigames & Brettspiele|Spiele]]
+- [[🎮 Minigames|Spiele]]
+- [[♟️ Brettspiele|Brettspiele]]
 - [[🎮 Game Studio|Game-Studio]]
 - [[✨ Vibe|Vibe]]
 - [[🥽 HydraVR|HydraVR]]

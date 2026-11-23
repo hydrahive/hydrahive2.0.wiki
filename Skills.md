@@ -82,4 +82,4 @@ So bekommt jeder Agent genau die Anleitungen, die zu seiner Rolle passen.
   bekommen.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/skills.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/skills.md`). Korrekturen bitte dort.*

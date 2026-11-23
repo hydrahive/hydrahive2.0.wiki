@@ -33,4 +33,4 @@ technisches Werkzeug; die Verantwortung für die Nutzung liegt bei dir.
   brauchst.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/streaming.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/streaming.md`). Korrekturen bitte dort.*

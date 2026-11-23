@@ -33,4 +33,4 @@ HydraHive begann Anfang 2026 mit Basteleien rund um Claude Code und einer Frage:
 HydraHive ist Tills Projekt. Es war zuerst für die eigene Familie gedacht und wird jetzt nach und nach für andere geöffnet.
 
 ---
-*Quelle: HydraHive-Handbuch im Discord („Was ist HydraHive?“) und [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md).*
+*Quelle: [README](https://github.com/hydrahive/hydrahive2.0/blob/main/README.de.md).*

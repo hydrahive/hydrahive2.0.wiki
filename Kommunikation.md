@@ -64,4 +64,4 @@ setzen dürfen, braucht in Discord die Bot-Berechtigung „Threads verwalten".
   Nachrichten möchtest.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/communication.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/communication.md`). Korrekturen bitte dort.*

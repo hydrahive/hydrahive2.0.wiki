@@ -72,4 +72,4 @@ Details und Einstellungen unter **System** bzw. **LLM-Konfiguration**.
 - **System-Status zuerst** bei jeder Störung — er sagt dir in Sekunden, wo es klemmt.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/dashboard.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/dashboard.md`). Korrekturen bitte dort.*

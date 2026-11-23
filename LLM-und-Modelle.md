@@ -106,4 +106,4 @@ Du kannst alle relevanten Provider gleichzeitig haben. Beim Anlegen eines Agents
 - **Token-Plan-Abo (Claude Max)** statt Pay-per-Use spart bei intensiver Nutzung deutlich
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/llm.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/llm.md`). Korrekturen bitte dort.*

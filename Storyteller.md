@@ -1,104 +1,221 @@
 # ✒️ Storyteller
 
-> ℹ️ **Stand dieses Textes:** HydraHive 2 (Beta), Storyteller 0.14.0, 08.10.2026. Aktuelle Version im Modul-Hub: **0.21.0**. Neuere Funktionen fehlen hier eventuell. Die Seite wird nach und nach auf den aktuellen Stand gebracht.
+Storyteller ist deine Schreibwerkstatt für Romane, Geschichten, Sach- und Lernbücher.
+Die KI hilft beim Schreiben, aber sie legt nur Vorschläge ab – du entscheidest, was ins Buch kommt.
+Ein Buch gehört immer zu einem Projekt, und alle mit Schreibrecht im Projekt können daran arbeiten.
 
-Ein Roman, an dem du seit Jahren knabberst. Die Familiengeschichte, die Oma erzählt hat. Ein Lernbuch für deinen Kurs: ✒️ **Storyteller** ist deine Schreibwerkstatt für **Bücher und Geschichten**. Die KI hilft beim Schreiben, aber sie **macht nur Vorschläge**. Du entscheidest, was ins Buch kommt.
+## So startest du
 
-> **Wichtig:** Ein Buch gehört immer zu einem **Projekt** und liegt dort unter `storyteller/books/`. Mitglieder können es lesen, wer Schreibrechte hat, auch bearbeiten. Das Modul ist anfangs **nur für Admins** freigeschaltet, weitere Nutzer gibt der Admin im **Admin-Cockpit → Freigaben** frei.
+1. Ein Admin installiert das Modul unter **Module** mit **Installieren**. Anfangs dürfen nur Admins es nutzen.
+   Andere Nutzer gibt der Admin unter **Freigaben** frei („Storyteller nutzen“).
+2. Öffne **Storyteller** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Schreibbüro**).
+3. Wähle oben bei **Projekt** das Projekt, in dem das Buch liegen soll.
+4. Klicke auf **Neues Buch**: **Titel**, **Art** (**Roman**, **Geschichte**, **Sachbuch**, **Lernbuch**), **Sprache**
+   (Deutsch oder English), **Zielgruppe** und optional eine **Idee (optional)**.
+5. Wähle unter **Wohin?** entweder **Eigenes Projekt mit Schreib-Team (empfohlen)** oder das aktuelle Projekt.
+   Dann **Buch anlegen**.
+6. Das Buch öffnet sich mit Teil 1, Kapitel 1 und Szene 1. Bei Sach- und Lernbüchern heißt es „Inhalt“ und
+   „Abschnitt“ statt „Teil“ und „Szene“. Schreib einfach los.
 
-## 📖 Ein Buch anlegen
-**Neues Buch** → Titel, Art (**Roman, Geschichte, Sachbuch, Lernbuch**), Sprache (Deutsch oder Englisch), Zielgruppe, optional eine Idee. Dann **Wohin?**: ein **eigenes Projekt mit Schreib-Team** (empfohlen, siehe unten) oder ins aktuelle Projekt. Das Buch öffnet sich mit Teil 1 → Kapitel 1 → Szene 1. Bei Sach- und Lernbüchern heißt es „Abschnitt“ statt „Szene“. Zum Ausprobieren: **Beispielbuch laden** („Die Verwandlung“ von Kafka). **Weiterschreiben** auf der Startseite öffnet das zuletzt bearbeitete Buch an der Stelle, wo du aufgehört hast.
+Zum Ausprobieren gibt es **Beispielbuch laden („Die Verwandlung“)**. **Weiterschreiben** öffnet das zuletzt
+bearbeitete Buch an der Stelle, an der du aufgehört hast (gemerkt in diesem Browser).
 
-## 🖥️ Der Arbeitsplatz
-- **Links, Navigator:** Gliederung aus Teilen, Kapiteln und Szenen. Szenen ziehst du mit der Maus oder mit **Alt+↑/↓**, umbenennen mit **F2**. Darunter die Steckbriefe.
-- **Mitte, Editor:** immer **eine Szene**, in ruhiger Lesebreite. Deutsche Anführungszeichen „…“ und der Gedankenstrich setzen sich beim Tippen selbst. **Ganzes Kapitel lesen** zeigt alle Szenen am Stück.
-- **Rechts, fünf Reiter:** **Szene** (Titel, Zusammenfassung, Perspektive, Stand, Schnappschüsse), **Steckbrief**, **KI**, **Team**, **Notizen**.
-- **Unten:** Speicherstand, Wörter (Szene, Kapitel, Buch) und **KI-Anteil**.
+## Was du damit machen kannst
 
-Gespeichert wird **automatisch**. **Strg+B**/**Strg+J** blenden die Spalten aus, **Strg+Shift+F** ist der Fokusmodus, **Strg+Shift+K** öffnet den **Chat** neben dem Editor.
+### Bücher
+Die Liste **Bücher** zeigt alle Bücher des gewählten Projekts mit Art, Wörtern und letzter Bearbeitung.
+**Öffnen** öffnet ein Buch, **Löschen** legt es in den Papierkorb. Unten in der Liste steht der **Papierkorb** mit
+gelöschten Büchern, dort holst du sie mit **Wiederherstellen** zurück.
+Liegt ein Buch in einem normalen Projekt, kannst du es mit **In eigenes Projekt umziehen** in ein eigenes Projekt
+mit Schreib-Team bringen. Szenen, Schnappschüsse, Vorschläge, Interviews und Hinweise ziehen mit. Im alten Projekt
+bleibt eine Sicherung im Papierkorb.
 
-Weiter geht's unten. 👇
+### Der Arbeitsplatz
+- Links, Navigator: die **Gliederung** aus Kapiteln und Szenen, darunter die Steckbriefe und ganz unten der
+  **Papierkorb** des Buchs. Szenen ziehst du mit der Maus oder mit Alt+↑/↓ an eine andere Stelle, F2 benennt um.
+  Neues legst du mit **Kapitel hinzufügen** und **Szene hinzufügen** (bzw. **Abschnitt hinzufügen**) an.
+  An jeder Szene zeigt ein Punkt den Stand (**Idee**, **Entwurf**, **überarbeitet**, **fertig**).
+- Mitte, Editor: immer eine Szene. Deutsche Anführungszeichen „…“ und der Gedankenstrich setzen sich beim Tippen
+  selbst. **Ganzes Kapitel lesen** zeigt alle Szenen des Kapitels am Stück, **Zurück zur Szene** führt zurück.
+- Rechts, fünf Reiter: **Szene**, **Steckbrief**, **KI**, **Team** und **Notizen**.
+- Unten, Statusleiste: Speicherstand, Wörter für **Szene**, **Kapitel** und **Buch** sowie der KI-Anteil des
+  Buchs. Unter **Tastenkürzel** stehen alle Kürzel.
 
-## 🧑‍🤝‍🧑 Steckbriefe
-Für jede **Figur**, jeden **Ort** und jeden **Gegenstand** ein Steckbrief: Name, **Spitznamen**, Beschreibung und freie Eigenschaften (*„Augenfarbe: grün“*). Bei Sach- und Lernbüchern heißen die Gruppen **Begriffe, Personen, Quellen**. Der Reiter **Szene** zeigt, welche Steckbriefe in der Szene vorkommen. Die KI bekommt genau diese mit, wenn der Name oder ein Spitzname im Text steht.
-> **Gut zu wissen:** Die KI **hält sich an die Steckbriefe**, auch an falsche. Steht dort „Schwester Gerda“, heißt sie im Text Gerda. Gute Steckbriefe = stimmige Texte.
+Gespeichert wird automatisch, etwa eine Sekunde nach dem Tippen. Strg+B blendet den Navigator aus, Strg+J die rechte
+Spalte, Strg+Shift+F schaltet den Fokusmodus, Strg+Shift+K öffnet den Chat.
 
-## 🛡️ Nichts geht verloren
-- **Schnappschüsse:** Vor jedem übernommenen KI-Text und vor jedem Wiederherstellen wird die Szene automatisch gesichert, bis zu 50 je Szene. Du kannst jederzeit einen von Hand anlegen und alte Stände zurückholen.
-- **Gleichzeitig bearbeiten:** Ändert jemand anderes (oder ein Agent) dieselbe Szene, kommt **„Inzwischen geändert“** mit der Wahl **Neu laden** oder **Meine Fassung behalten**. Die Fassung, die du nicht nimmst, landet als Schnappschuss. Nichts wird still überschrieben.
-- **Speichern schlägt fehl?** Die Statusleiste wird rot, der Text bleibt im Fenster.
-- **Gelöschte Bücher und Szenen** wandern in den Papierkorb des Projekts (`storyteller/trash`), Szenen samt Schnappschüssen.
+### Reiter „Szene“
+Hier pflegst du **Titel**, **Zusammenfassung**, **Perspektive** und **Stand** der Szene. Die Zusammenfassung ist
+wichtig: Aus ihr schreibt die KI die Szene, und sie ist das Gedächtnis des Buchs.
+- **In dieser Szene** zeigt, welche Steckbriefe im Text vorkommen (Name oder Spitzname).
+- Kapitel-Zusammenfassung: Für das Kapitel der Szene gibt es ein eigenes Feld. Es wird beim Verlassen des Felds
+  gespeichert. **Zusammenfassung erzeugen** lässt die KI aus den Szenen-Zusammenfassungen einen Vorschlag machen,
+  den du mit **Übernehmen** speicherst oder mit **Verwerfen** wegwirfst.
+- **Schnappschüsse**: Vor jedem angenommenen KI-Vorschlag und vor jedem Wiederherstellen sichert Storyteller die
+  Szene selbst. Mit **Schnappschuss jetzt** legst du einen von Hand an, mit **Wiederherstellen** holst du einen alten
+  Stand zurück. Je Szene bleiben die letzten 50.
+- **Frühere Vorschläge**: Ersetzte und verworfene Vorschläge landen hier. Mit **Zurückholen** wird ein alter
+  Vorschlag wieder zum offenen Vorschlag.
+- Ganz unten löschst du die Szene (**Szene löschen** bzw. **Abschnitt löschen**).
 
-## ✨ Die KI: fünf Modi
-Im Reiter **KI** wählst du oben den Modus. Die Buchart wählt vor: Roman und Geschichte starten mit **Szene schreiben**, Sach- und Lernbuch mit **Interview**.
+### Reiter „Steckbrief“
+Für jede Figur, jeden Ort und jeden Gegenstand ein Steckbrief (Gruppen **Figuren**, **Orte**, **Gegenstände**; bei
+Sach- und Lernbüchern **Begriffe**, **Personen**, **Quellen**). Mit **Neu** legst du einen an. Jeder hat **Name**,
+**Spitznamen / andere Namen**, **Beschreibung** und freie **Eigenschaften** (z. B. Augenfarbe: grün), die du mit
+**Eigenschaft hinzufügen** ergänzt. Die KI bekommt die Steckbriefe mit, deren Name oder Spitzname im Text steht, und
+hält sich daran.
 
-**1. Bearbeiten:** Text markieren → **Umschreiben, Ausbauen, Kürzen** oder **Weiterschreiben**. Ohne Markierung schreibt die KI ab dem Cursor weiter. Der Vorschlag erscheint rechts, **Annehmen** mit Strg+Enter, **Ablehnen** mit Esc, oder **Nochmal**. Mit geschickt werden die Szene, die Zusammenfassungen der zwei Szenen davor, die passenden Steckbriefe und Art, Sprache und Zielgruppe des Buchs. Nicht das ganze Buch.
+### Reiter „KI“: fünf Modi
+Oben wählst du den Modus. Bei Sach- und Lernbüchern startet der Reiter mit **Interview**, bei Romanen und
+Geschichten mit **Szene schreiben**, wenn die Szene leer ist, sonst mit **Bearbeiten**.
 
-**2. Szene schreiben:** Für eine Szene mit **Zusammenfassung**. Du wählst die Länge (**kurz ~800, mittel ~1.500, lang ~2.500 Wörter** oder frei) und eine **Stilangabe** für das Buch (*„Präteritum, nüchtern, wenig Dialog“*). Die KI schreibt in bis zu 4 Abschnitten, du siehst den Text **live entstehen**. Vorher zeigt sie eine Schätzung der Tokens. Hat die Szene schon Text, kommt das Ergebnis nur als Vorschlag. Nach dem Übernehmen schreibt die KI eine kurze Zusammenfassung, wenn das Feld leer war. Eine eigene bleibt immer stehen.
+- **Bearbeiten**: Text markieren, dann **Umschreiben**, **Ausbauen**, **Kürzen** oder **Weiterschreiben**. Ohne
+  Markierung schreibt die KI ab dem Cursor weiter. Den Vorschlag nimmst du mit **Annehmen (Strg+Enter)**, lehnst ihn
+  mit **Ablehnen (Esc)** ab oder holst mit **Nochmal** einen neuen. Unter **Modell:** kannst du mit **ändern** ein
+  Modell für das Buch wählen.
+- **Szene schreiben**: Die KI schreibt die ganze Szene aus ihrer Zusammenfassung, den Steckbriefen und dem, was vorher
+  geschah. Du wählst die **Länge** (**kurz (~800 Wörter)**, **mittel (~1.500)**, **lang (~2.500)** oder eine eigene
+  Zahl) und kannst einen **Stil (für dieses Buch)** angeben. Vorher siehst du eine Schätzung der Tokens, dann
+  **Szene schreiben**. Der Text entsteht live, **Abbrechen** geht jederzeit. Danach **Übernehmen** (bzw.
+  **Ersetzen (Schnappschuss davor)**, wenn die Szene schon Text hat), **Verwerfen** oder **Nochmal**. War die
+  Zusammenfassung leer, schreibt die KI nach dem Übernehmen eine. Eine eigene bleibt immer stehen.
+- **Kapitel/Buch**: Die KI schreibt viele Szenen nacheinander im Hintergrund. **Umfang**: **dieses Kapitel**,
+  **ab dieser Szene** oder **ganzes Buch**. Geschrieben werden nur Szenen mit Zusammenfassung. Leere Szenen füllt die
+  KI direkt. **Szenen mit Text überspringen** ist vorgewählt; schaltest du es aus, bekommen solche Szenen einen
+  Vorschlag. Vor dem Start bestätigst du die Schätzung, danach siehst du den Fortschritt und kannst weiterarbeiten
+  oder das Buch schließen. Abbrechen geht jederzeit, fertige Szenen bleiben. Pro Buch läuft immer nur ein Lauf.
+  Hier liegen außerdem:
+  - **Gliederung aus Idee …**: Idee, Anzahl **Kapitel** (1 bis 40) und **Szenen je Kapitel** (1 bis 8) eingeben, **Gliederung vorschlagen**.
+    Die KI schlägt Kapitel, Szenen mit Zusammenfassung und neue Steckbriefe vor. Du änderst oder streichst, dann
+    **Übernehmen**. Vorher wird nichts gespeichert.
+  - **Kostengrenze je Auftrag** (siehe „Gut zu wissen“).
+  - Der Schalter **Autor darf die Gliederung direkt ändern (sonst als Vorschlag)** (siehe „Mit Buddy und Agenten“).
+  - Gliederungs- und Umbau-Vorschläge von Agenten.
+- **Interview**: Für Erinnerungen, Sach- und Lernbücher. **Fragen vorschlagen** lässt die KI Fragen zum Kapitel
+  stellen (bis zu 20, du kannst sie ändern und mit **Weitere Fragen vorschlagen** ergänzen). Du antwortest getippt
+  oder mit **Diktieren**, Stichworte reichen. **Kapitel aus den Antworten schreiben …** lässt die KI das Kapitel in
+  deiner Stimme schreiben. Sie hat die Anweisung, nichts dazuzuerfinden.
+- **Im Chat**: Du arbeitest mit dem Projekt-Agenten am Buch (siehe „Mit Buddy und Agenten“).
 
-**3. Kapitel/Buch:** Die KI schreibt **viele Szenen nacheinander im Hintergrund**. Umfang: **dieses Kapitel**, **ab dieser Szene** oder **ganzes Buch**. Du kannst weiterarbeiten oder das Buch schließen, der Fortschritt läuft mit (*„3 von 12 · Gerade: Die Nacht“*). **Abbrechen** geht jederzeit, fertige Szenen bleiben.
-- Geschrieben werden nur Szenen **mit Zusammenfassung**. **Leere** Szenen füllt die KI direkt, Szenen mit Text überspringt sie (abschaltbar, dann gibt es einen **Vorschlag an der Szene**).
-- **Gliederung aus Idee:** Du gibst Idee, Kapitelzahl und Szenen je Kapitel vor, die KI schlägt Kapitel, Szenen mit Zusammenfassung und neue Steckbriefe vor. Du änderst oder streichst, dann **Übernehmen**. Vorher wird nichts gespeichert.
-- **Kosten:** Vor dem Start siehst du eine Schätzung in Tokens (und in Cent, wenn der Tarif bekannt ist) und musst bestätigen. Je Buch lässt sich eine **Kostengrenze** setzen. Wird sie erreicht, endet der Lauf, das Geschriebene bleibt. Pro Buch läuft immer nur ein Lauf.
+### Vorschläge
+Wo die KI oder ein Agent nicht direkt schreibt, liegt ein Vorschlag bereit. Szenen und Steckbriefe mit offenem
+Vorschlag haben einen gelben Punkt.
+- Text: Ein Hinweis über dem Editor. **Ansehen** zeigt den Vorschlag, **Ersetzen (Schnappschuss davor)**
+  übernimmt ihn, **Verwerfen** wirft ihn weg. Dein Text bleibt, bis du übernimmst. Ist der Vorschlag viel kürzer als
+  die Szene, steht eine Warnung dabei.
+- Titel, Zusammenfassung, Perspektive: im Reiter **Szene** als alt und neu. Du hakst an, was du willst, dann
+  **Ausgewählte übernehmen**.
+- Steckbriefe: Neue erscheinen mit **Vorschlag** in der Liste (**Anlegen**), Änderungen am Steckbrief selbst
+  (**Änderung übernehmen**). Beides lässt sich **Verwerfen**.
+- Neue Kapitel und Umbau der Gliederung: unter **Kapitel/Buch**, mit **Übernehmen** oder **Verwerfen**.
 
-**4. Interview:** Für Erinnerungen, Sachbuch und Ratgeber. Die KI stellt **Fragen zum Kapitel** (bis 20, du kannst sie ändern und ergänzen). Du antwortest **getippt oder diktiert** 🎤, Stichworte reichen. Dann **Kapitel aus den Antworten schreiben**: Die KI schreibt in **deiner Stimme** und hat die klare Anweisung, **nichts dazuzuerfinden**. Lücken bleiben Lücken.
+Jede Szene merkt sich, woher ihr Text kommt. Im Navigator zeigt ein Funken-Symbol **KI-Entwurf** oder
+**KI-Entwurf, bearbeitet** an,
+die Statusleiste zeigt den KI-Anteil des ganzen Buchs.
 
-**5. Im Chat:** Du arbeitest mit einem Agenten am Buch, direkt im Storyteller. Er liest das Buch und legt Text, Szenen-Infos, Steckbriefe oder neue Kapitel als **Vorschlag** ab, mehr dazu unten.
+### Reiter „Team“
+Hier legen Agenten ihre Ergebnisse ab: **Hinweis** (ein Befund an einer Stelle, z. B. ein Widerspruch) und **Notiz**
+(Wissen, z. B. Recherche mit Quellen). **Anzeigen für** **Szene**, **Kapitel** oder **Buch**. Jeden Eintrag
+markierst du als **Erledigt**, kannst ihn **Verwerfen** oder springst mit **Zur Szene** hin. Im Navigator zeigt eine
+Zahl an der Szene, wie viele Hinweise offen sind.
 
-## 📝 Vorschläge
-Wo die KI nicht direkt schreiben darf, liegt ein **Vorschlag bereit**, an Szenen und Steckbriefen mit **gelbem Punkt**.
-- **Text:** Hinweis über dem Editor → **Ansehen**, **Übernehmen** (vorher ein Schnappschuss) oder **Verwerfen**. Dein Text bleibt, bis du übernimmst. Ist der Vorschlag viel kürzer als die Szene, steht eine **Warnung** dabei.
-- **Titel, Zusammenfassung, Perspektive:** im Reiter **Szene** als alt → neu. Du hakst an, was du willst, und klickst **Ausgewählte übernehmen**.
-- **Steckbriefe:** neue als Eintrag „Vorschlag“ in der Liste, Änderungen mit gelbem Punkt am Steckbrief. **Anlegen** bzw. **Änderung übernehmen** oder **Verwerfen**.
-- **Neue Kapitel:** im Modus **Kapitel/Buch** als Gliederung zum Bearbeiten. **Übernehmen** hängt sie hinten an.
+Unter **Team beauftragen** schickst du in einem Buch-Projekt mit Schreib-Team genau einen Helfer los, ohne Chat:
+**Szene prüfen**, **Lektorat** und **Steckbriefe pflegen** (je **für diese Szene**), **Kritisch lesen** und
+**Aufbau prüfen** (je **für dieses Kapitel**). Vorher siehst du die geschätzten Kosten, dann **Starten**. Während er
+läuft, hältst du ihn mit **Stoppen** an. Unter **Letzte Aufträge** stehen Status, Kosten und ein Link zum
+**Verlauf**.
 
-## 🏷️ Herkunft und KI-Anteil
-Jede Szene weiß, woher ihr Text kommt: von dir, **KI-Entwurf** oder **KI-Entwurf, bearbeitet**. Die Statusleiste zeigt den **KI-Anteil** des Buchs.
+### Reiter „Notizen“
+Ein freies Textfeld für Ideen, offene Fragen und Recherche zum Buch. Es wird mit dem Buch gespeichert.
 
-## 🤖 Welches Modell?
-Fest eingebaut ist **keins**, sonst gilt das HydraHive-Standardmodell. Je Buch wählbar: **Modell** und **Ghostwriter-Modell**, auch lokale. Erfahrung: **Große Modelle** halten sich besser an Vorgaben, **kleine** schreiben kürzer und erfinden eher.
+### Das Schreib-Team
+Mit **Eigenes Projekt mit Schreib-Team (empfohlen)** bekommt das Buch ein eigenes Projekt mit seinem Namen. Darin
+arbeiten:
+- der Autor: dein Chat-Partner. Er schreibt mit dir, plant und gibt den Helfern Aufträge.
+- sieben Helfer: Plausibilität (Widersprüche zu Steckbriefen und Zeitlinie), Recherche (Sachfragen mit Quellen,
+  im Netz), Lektor (Stil, Wiederholungen, KI-Floskeln), Kritiker (Lücken in Handlung und Logik), Kreativ (Wendungen,
+  Alternativen), Struktur (Aufbau, Tempo) und Steckbrief-Pfleger (neue Fakten in die Steckbriefe).
 
-## 🔧 Werkzeuge der Agenten
-`storyteller_books`, `storyteller_outline` (Gliederung, Steckbriefe, offene Hinweise), `storyteller_read` (Szenen, lange in Abschnitten, auch Interviews) und `storyteller_notes` zum Lesen. Zum Vorschlagen: `storyteller_propose_text` (Szenentext), `…_scene_info` (Titel, Zusammenfassung, Perspektive), `…_entity` (Steckbrief), `…_outline` (neue Kapitel). Dazu `storyteller_note` für Hinweise und Notizen. **Direkt ändern kann kein Agent etwas.**
+Das Team hat keine Shell, keine Dateien und kein Git. Es schreibt nur Vorschläge, Hinweise und Notizen. Löschst du
+das Buch, bleiben Projekt und Team bestehen; löschen kannst du sie im Projekt-Cockpit.
 
-## 👥 Das Schreib-Team
-Mit **Neues Buch → Eigenes Projekt mit Schreib-Team** bekommt das Buch ein eigenes Projekt mit Namen des Buchs. Darin arbeiten:
-- **Autor:** dein Chat-Partner. Er schreibt mit dir, plant und gibt den Helfern Aufträge, die im Hintergrund laufen. Danach fasst er dir die Ergebnisse zusammen.
-- **Sieben Helfer:** **Plausibilität** (Widersprüche zu Steckbriefen und Zeitlinie), **Recherche** (Sachfragen mit Quellen, im Netz), **Lektor** (Stil, Wiederholungen, KI-Floskeln), **Kritiker** (Logiklücken, Spannung), **Kreativ** (Wendungen, Alternativen), **Struktur** (Aufbau, Tempo) und **Steckbrief-Pfleger** (neue Fakten in die Steckbriefe).
+## Mit Buddy und Agenten
 
-Alle nutzen das Modell des Buchs, sonst das HydraHive-Standardmodell. Das Team hat **keine Shell, keine Dateien, kein Git**, es schreibt nur und ändert nichts direkt. Löschst du das Buch, bleiben Projekt und Team, die löschst du im Projekt-Cockpit.
-> **Freigabe:** Anfangs nur für Admins, für andere gibt es **„Storyteller: Buch als eigenes Projekt mit Schreib-Team anlegen“**.
+Agenten, die die Storyteller-Werkzeuge haben, erreichen die Bücher des Projekts, zu dem der Chat gehört.
 
-## 📌 Reiter „Team“: Hinweise und Notizen
-Die Helfer legen ihre Ergebnisse hier ab: **Hinweise** (ein Befund an einer Stelle, z. B. ein Widerspruch) und **Notizen** (Wissen, z. B. Recherche mit Quellen). Anzeigen für **Szene, Kapitel oder Buch**, aufklappen, **Erledigt**, **Verwerfen** oder **Zur Szene**. Im Navigator zeigt eine **Zahl** an der Szene, wie viele Hinweise offen sind.
+So startest du den Chat: Die Sprechblase oben rechts im Buch (nur mit Schreibrecht) oder Strg+Shift+K öffnet
+den Chat rechts neben dem Editor, die Breite lässt sich ziehen. Im Modus **Im Chat** gibt es außerdem
+**Hier im Storyteller chatten** und **Im neuen Tab öffnen** (mit **Einstieg kopieren** für den ersten Satz). Jedes
+Buch hat seinen eigenen Chat, der Verlauf bleibt. Neue Vorschläge erscheinen von selbst, geprüft wird alle
+10 Sekunden.
 
-## 🖱️ Team-Knöpfe: Helfer ohne Chat losschicken
-Oben im Reiter **Team**: **Szene prüfen** (Plausibilität), **Lektorat** (Lektor, mit Überarbeitungs-Vorschlag), **Steckbriefe pflegen** (je für die Szene), **Kritisch lesen** und **Aufbau prüfen** (je fürs Kapitel). Vorher siehst du die **Kosten-Schätzung**, dann **Starten**. Während er läuft: **Stoppen**. Danach Status, echte Kosten und Link zum Verlauf. Höchstens 3 Aufträge je Buch gleichzeitig, jeder höchstens 15 Minuten.
+Im Buch-Projekt antwortet der Autor. Liegt das Buch in einem normalen Projekt, antwortet dessen Projekt-Agent. Fehlen
+ihm Werkzeuge, kann ein Admin sie mit **Werkzeuge zuschalten** dazuholen.
 
-## 💬 So startest du den Chat
-**Sprechblase** 💬 oben rechts (nur mit Schreibrecht) oder **Strg+Shift+K**: Der Chat öffnet sich **rechts neben dem Editor**, die Breite lässt sich ziehen. Jedes Buch hat seinen eigenen Chat, der Verlauf bleibt. Wer lieber im großen Fenster arbeitet: **KI → Im Chat → Im neuen Tab öffnen**. Neue Vorschläge erscheinen von selbst, geprüft wird alle 10 Sekunden.
-> **Buch im bestehenden Projekt?** Dann antwortet dessen Projekt-Agent. Er braucht die Storyteller-Werkzeuge, fehlen sie, schaltet ein Admin sie per Knopf **Werkzeuge zuschalten** dazu. Besser: In der Bücherliste **In eigenes Projekt umziehen** (gleiche Freigabe wie oben). Szenen, Schnappschüsse, Vorschläge, Interviews und Hinweise ziehen mit, erst nach geprüfter Kopie. Im alten Projekt bleibt eine Sicherung im Papierkorb.
+Werkzeuge:
+- Lesen: `storyteller_books` (Bücher), `storyteller_outline` (Gliederung, Steckbriefe, offene Vorschläge und
+  Hinweise), `storyteller_read` (bis zu drei Szenen, lange in Abschnitten, auch das Interview eines Kapitels),
+  `storyteller_notes` (Hinweise und Notizen).
+- Vorschlagen: `storyteller_propose_text` (Szenentext), `storyteller_propose_scene_info` (Titel, Zusammenfassung,
+  Perspektive), `storyteller_propose_entity` (Steckbrief neu oder geändert), `storyteller_propose_outline` (neue
+  Kapitel mit Szenen).
+- Gliederung umbauen: `storyteller_restructure` (Kapitel umbenennen, anlegen, löschen, verschieben; Szenen anlegen,
+  löschen, verschieben; Kapitel-Zusammenfassung setzen).
+- Ablegen: `storyteller_note` (Hinweis oder Notiz im Reiter **Team**).
 
-## 💡 Drei Beispiele
+Was man fragen kann, zum Beispiel:
+- „Lies Szene 3 und mach den Dialog knapper, ohne den Inhalt zu ändern.“ – der Agent legt einen Textvorschlag ab.
+- „Prüf Kapitel 2 auf Widersprüche zu den Steckbriefen.“ – die Befunde kommen als Hinweise in den Reiter **Team**.
+- „Teil Kapitel 4 in zwei Kapitel auf.“ – der Autor legt einen Umbau-Vorschlag mit Vorher und Nachher ab.
 
-## Der Krimi
-Neues Buch mit Schreib-Team, Idee eintragen → **Gliederung aus Idee** mit 8 Kapiteln → durchsehen, übernehmen. Dann **Kapitel/Buch** für Kapitel 1. Danach im Reiter **Team** auf **Szene prüfen** und **Kritisch lesen** klicken und die Hinweise abarbeiten.
+Was nicht geht:
+- Szenentext, Szenen-Infos und Steckbriefe ändert kein Agent direkt. Es bleibt immer beim Vorschlag.
+- Die Gliederung ändert nur der Autor direkt, und nur wenn im Buch der Schalter
+  **Autor darf die Gliederung direkt ändern (sonst als Vorschlag)** an ist. Gelöschtes landet dann im Papierkorb.
+  Helfer machen immer nur Vorschläge.
+- Agenten sehen nur die Bücher des Projekts, zu dem der Chat gehört. Bücher anlegen oder löschen können sie nicht.
+- Wer im Projekt nur Leserechte hat, kann über den Agenten nur lesen, keine Vorschläge ablegen.
 
-## Omas Geschichte
-Sachbuch anlegen, Kapitel „Kindheit auf dem Hof“. Im **Interview** diktiert Oma ihre Antworten, die KI schreibt daraus das Kapitel in ihren Worten, ohne etwas zu erfinden.
+## Gut zu wissen
 
-## Der Lektor im Chat
-*„Lies Szene 3 und mach den Dialog zwischen Anna und dem Kommissar knapper, ohne den Inhalt zu ändern.“* Der Autor liest, legt einen Vorschlag mit Notiz ab, du vergleichst und entscheidest.
+- Wo die Bücher liegen: als Markdown- und JSON-Dateien im Ordner storyteller/books des Projekts. Du kannst sie mit
+  dem Projekt sichern, und Agenten des Projekts können sie lesen.
+- Nichts wird still überschrieben: Ändert jemand anderes (oder ein Agent) gleichzeitig dieselbe Stelle, kommt
+  **Inzwischen geändert** mit der Wahl **Neu laden** oder **Meine Fassung behalten**. Bei Szenen wird die Fassung,
+  die du nicht nimmst, als Schnappschuss gesichert.
+- Speichern fehlgeschlagen: Die Statusleiste meldet es, der Text bleibt im Fenster. Mit **nochmal** versuchst du
+  es erneut. Fenster dann nicht schließen.
+- Papierkorb: Gelöschte Bücher, Kapitel und Szenen landen im Papierkorb des Projekts und lassen sich
+  wiederherstellen. Szenen und Kapitel kehren an ihre alte Stelle zurück, wenn es sie noch gibt. Das letzte Kapitel
+  und die letzte Szene eines Buchs lassen sich nicht löschen. Gelöschte Steckbriefe kommen nicht in den Papierkorb.
+- Frühere Vorschläge: Je Szene und Art bleiben die letzten 10 ersetzten oder verworfenen Vorschläge.
+- Modell: Je Buch wählst du das **Modell:** (Modus **Bearbeiten**) und das **Ghostwriter-Modell:** (Modus
+  **Szene schreiben**). Ohne eigene Wahl nimmt Storyteller das Agenten-Template „Storyteller (Schreib-Team)“.
+  Autor und Helfer neu angelegter Buch-Projekte sind an dieses Template gebunden. Ein Admin stellt es unter **LLM** →
+  **Agenten-Templates** ein.
+- Kosten: Vor jedem Lauf, jeder Szene und jedem Team-Auftrag siehst du eine Schätzung in Tokens, bei bekanntem
+  Preis auch in Cent. Die Zahlen sind geschätzt. Mit **Kostengrenze je Auftrag** und **begrenzen** setzt du je Buch
+  eine Grenze zwischen 1.000 und 20.000.000 Tokens (Eingabe + Ausgabe). Sie gilt für jeden Lauf, jede einzelne Szene
+  und jeden Team-Auftrag. Liegt die Schätzung darüber, kannst du mit „Trotzdem …“ starten, dann gilt die Grenze für
+  diesen Auftrag nicht. Wird die Grenze während eines Laufs erreicht, endet er mit **Kostengrenze erreicht**; das
+  Geschriebene bleibt.
+- Datenschutz: Für KI-Funktionen geht nur der nötige Ausschnitt an das eingestellte Sprachmodell. Beim Bearbeiten
+  sind das die Szene, die Zusammenfassungen der zwei Szenen davor und die passenden Steckbriefe. Beim Schreiben ganzer
+  Szenen kommen Titel und Zusammenfassungen der übrigen Szenen und das Ende der vorigen Szene dazu, aber keine
+  anderen Szenentexte.
+- Grenzen: 200 KB je Szene, 2.000 Szenen je Buch, 200 Szenen je Hintergrund-Lauf, 500 Steckbriefe, 500 offene
+  Hinweise je Buch, 20 Interview-Fragen je Kapitel. Höchstens 3 Team-Aufträge je Buch gleichzeitig, jeder höchstens
+  15 Minuten. Höchstens 20 KI-Anfragen pro Minute und eine KI-Anfrage je Buch zur selben Zeit.
+- Freigaben: „Storyteller nutzen“ und „Storyteller: Buch als eigenes Projekt mit Schreib-Team anlegen“ sind
+  anfangs nur für Admins. Ohne die zweite Freigabe gibt es kein eigenes Projekt mit Schreib-Team und keinen Umzug.
+- Nur Leserechte im Projekt: Du kannst das Buch lesen, KI-Funktionen und der Chat sind gesperrt.
+- Eigenständig formulieren: Die KI hat die Anweisung, keine bekannten Texte anderer Autoren zu zitieren oder
+  nachzuschreiben. Prüfen kann sie das gegen fremde Werke nicht.
+- Typische Meldungen: „Das gewählte Modell ist auf diesem Server gerade nicht verfügbar“ (ein anderes Modell
+  wählen), „Zu viele KI-Anfragen – bitte eine Minute warten.“, „Für dieses Buch läuft schon ein Ghostwriter-Lauf.“ (warten oder den Lauf
+  abbrechen), „Erst eine Zusammenfassung für die Szene eintragen“ (im Reiter **Szene**).
 
-## 🧠 Gut zu wissen
-- Bücher sind ganz normale **Markdown- und JSON-Dateien im Projekt**. Du kannst sie mit dem Projekt sichern und versionieren, und Agenten können sie lesen.
-- Grenzen: 200 KB je Szene, 2.000 Szenen je Buch, 200 Szenen je Hintergrund-Lauf, 500 offene Hinweise je Buch.
-- Token-Zahlen sind **geschätzt** (darum „ca.“). Bei Abo-Login gibt es keine Euro-Angabe, aber dein Nutzungslimit zählt mit. Aufträge an die Helfer kosten ebenfalls.
-- Die KI soll **eigenständig formulieren** und keine bekannten Texte anderer Autoren abschreiben. Prüfen kann sie das gegen fremde Werke nicht.
-
-**🔗 Passt dazu:** Projekte · Agenten · LLM & Modelle · Voice · Atelier
-
-*Stand: HydraHive 2 (Beta), Storyteller 0.14.0, 08.10.2026*
+*Stand: Storyteller 0.21.1, 22.11.2026*
 
 ---
-*Quelle: HydraHive-Handbuch im Discord. Stand siehe oben; einzelne Details können sich seitdem geändert haben.*
+*Quelle: In-App-Hilfe von HydraHive (Modul-Repo `storyteller/frontend/help/de/storyteller.md`). Korrekturen bitte dort.*

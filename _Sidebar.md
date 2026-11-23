@@ -26,14 +26,11 @@
 - [[Teamchat|Teamchat]]
 - [[Butler|Butler]]
 - [[Credentials|Credentials]]
-- [[Vault|Vault]]
 - [[Freigaben & Gruppen|Freigaben-und-Gruppen]]
 - [[Föderation|Foederation]]
-- [[Discord-Serververwaltung|Discord-Serververwaltung]]
 - [[Home Assistant|Home-Assistant]]
 - [[Voice|Voice]]
 - [[VoIP|VoIP]]
-- [[Websuche|Websuche]]
 
 **🗂️ Organisieren & Alltag**
 - [[Aufgaben|Aufgaben]]
@@ -45,15 +42,18 @@
 - [[Haushaltsbuch|Haushaltsbuch]]
 - [[Cryptoboard|Cryptoboard]]
 - [[Meine Akte|Meine-Akte]]
+- [[Rechtsberatung|Rechtsberatung]]
 
 **🎨 Kreativ & Medien**
 - [[Studio|Studio]]
 - [[Atelier|Atelier]]
 - [[Storyteller|Storyteller]]
 - [[Video-Editor|Video-Editor]]
-- [[Musik|Musik]]
+- [[Tonstudio|Tonstudio]]
+- [[Mediaplayer|Musik]]
 - [[Radiostream|Radiostream]]
 - [[Mediacenter|Mediacenter]]
+- [[Vitrine|Vitrine]]
 - [[Streaming-Downloader|Streaming]]
 
 **🔎 Recherche**
@@ -62,7 +62,6 @@
 
 **🖥️ Server & Betrieb**
 - [[System|System]]
-- [[Admin-Cockpit|Admin-Cockpit]]
 - [[Benutzer|Benutzer]]
 - [[Module, Plugins & Extensions|Module]]
 - [[Plugins|Plugins]]
@@ -71,14 +70,15 @@
 - [[Container|Container]]
 - [[Compute-Nodes|Compute-Nodes]]
 - [[Compute-Jobs|Compute-Jobs]]
-- [[Archiv & Sicherung|Archiv-und-Sicherung]]
 - [[Archiver|Archiver]]
 - [[Netzwerk|Netzwerk]]
 - [[AI-Sicherheit|AI-Sicherheit]]
+- [[Mining|Mining]]
 - [[TV-Werkstatt|TV-Werkstatt]]
 
 **🎮 Freizeit & Eigenständiges**
-- [[Minigames & Brettspiele|Spiele]]
+- [[Minigames|Spiele]]
+- [[Brettspiele|Brettspiele]]
 - [[Game Studio|Game-Studio]]
 - [[Vibe|Vibe]]
 - [[HydraVR|HydraVR]]

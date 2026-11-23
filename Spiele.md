@@ -1,46 +1,59 @@
-# 🎮 Minigames & Brettspiele
+# 🎮 Minigames
 
-> ℹ️ **Stand dieses Textes:** HydraHive 2 (Beta), 29.09.2026. Aktuelle Version im Modul-Hub: **1.0.5**. Neuere Funktionen fehlen hier eventuell. Die Seite wird nach und nach auf den aktuellen Stand gebracht.
+Minigames ist eine Sammlung kleiner Browser-Spiele: **Snake**, **Space Invaders** und **Frogger**. Die Spiele
+starten mit einem Klick, ohne Einrichtung. Deine Punkte landen in einer gemeinsamen **Bestenliste**.
 
-Kurz den Kopf freikriegen, ohne das Fenster zu wechseln. 🎮 HydraHive hat zwei kleine Spiele-Module: **Minigames** für Retro-Spaß und **Brettspiele** mit Schach, auch gegen ein KI-Modell.
+## So startest du
 
-> Beide sind **optionale Module**. Der Admin installiert sie unter **Einstellungen → Module**. Danach stehen sie im Menü.
+1. Ein Admin installiert das Modul unter **Module** mit **Installieren**.
+2. Öffne **Minigames** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Freizeit**).
+3. Klicke auf eine Spiel-Kachel. Das Spiel öffnet sich groß über der Seite und läuft sofort los.
 
-## 🕹️ Minigames
-Drei Klassiker: **Snake**, **Space Invaders** und **Frogger**.
-- Ein Spiel anklicken, schon geht es los.
-- **Steuerung:** Pfeiltasten oder **WASD**. Bei Space Invaders schießt die **Leertaste**.
-- Nach dem Ende startet **Leertaste** oder **Enter** neu. **ESC** schließt das Spiel.
-- Jede Runde landet in der **Bestenliste**. Gezählt wird pro Person der beste Wert. Schlägst du deinen eigenen Rekord, erscheint „★ Persönlicher Rekord!“.
+## Was du damit machen kannst
 
-## ♟️ Brettspiele: Schach
-Drei Spielarten:
-- **👥 2 Spieler (ein Gerät):** Ihr wechselt euch am selben Bildschirm ab.
-- **🤖 Gegen Computer:** Eine eingebaute Schach-Logik rechnet drei Halbzüge voraus. Stark genug für eine lockere Partie.
-- **🧠 Gegen ein KI-Modell:** Ein echtes Sprachmodell zieht gegen dich. Das Modell wählst du vorher aus der Liste.
-Du spielst **Weiß**, Computer oder KI spielen Schwarz. Figur anklicken, dann das Zielfeld. Rochade und En passant sind dabei. Ein Bauer auf der letzten Reihe wird immer zur Dame.
-Oben gibt es **Neue Partie** und **Modus** zum Wechseln.
+### Spiel auswählen
+- Die Seite **Minigames** zeigt eine Kachel je Spiel: **Snake**, **Space Invaders** und **Frogger**.
+- Ein Klick auf eine Kachel startet das Spiel in einem großen Fenster über der Seite.
+- Auf der Buddy-Seite gibt es im Kasten **Werkzeuge** zusätzlich den Link **Spiele**, der zu den Minigames führt
+  (nur auf breiten Bildschirmen sichtbar).
 
-## 🧠 Wie spielt ein Sprachmodell Schach?
-Das Modell bekommt die Stellung und eine **Liste aller erlaubten Züge**. Es darf nur einen davon wählen. Ein unmöglicher Zug kann so nicht passieren.
-Liefert das Modell nichts Brauchbares, springt die eingebaute Schach-Logik ein. Unter dem Brett steht dann „**Notzug (Minimax)**“. Die Partie läuft einfach weiter.
+### Das Spielfenster
+- Oben stehen der Name des Spiels und dein aktueller Punktestand.
+- Unter dem Spielfeld steht die Kurzanleitung: **Steuerung: Pfeiltasten oder WASD · Neustart: Leertaste · Schließen: ESC**.
+- Ist eine Runde vorbei, startest du mit der Leertaste (oder der Eingabetaste) neu.
+- Mit ESC oder dem X oben rechts verlässt du das Spiel.
 
-## 💡 Drei Beispiele
-**Die Kaffeepause:** Eine Runde Snake. Wer knackt heute den Rekord in der Bestenliste?
-**Der Modell-Test:** Zwei Modelle nacheinander gegen dich spielen lassen. Wie oft braucht jedes einen Notzug? Das zeigt anschaulich, wie gut ein Modell Regeln einhält.
-**Das Duell am Tisch:** Zu zweit am selben Bildschirm Schach spielen, ganz ohne KI.
+### Die drei Spiele
+- **Snake**: Du lenkst eine Schlange über das Feld. Jedes gefressene Häppchen bringt 10 Punkte und macht die
+  Schlange länger. Die Runde endet, wenn sie gegen den Rand oder sich selbst stößt. Umdrehen in die Gegenrichtung
+  geht nicht.
+- **Space Invaders**: Du steuerst die Kanone unten mit den Pfeiltasten links/rechts oder A/D und schießt mit der
+  Leertaste oder Pfeil nach oben. Jeder getroffene Alien bringt 10 Punkte. Je weniger Aliens übrig sind, desto
+  schneller werden sie. Die Runde endet, wenn dich ein Schuss der Aliens trifft oder sie unten ankommen.
+- **Frogger**: Du bringst einen Frosch von unten nach oben, erst über die Straße, dann über den Fluss. Auf dem
+  Fluss überlebst du nur auf den Baumstämmen. Jedes neue Feld nach oben bringt 10 Punkte, das Ziel ganz oben
+  50 Punkte. Danach geht es unten wieder los. Die Runde endet bei einem Auto, im Wasser oder wenn dich ein
+  Baumstamm aus dem Bild trägt.
 
-## 🧠 Gut zu wissen
-- Die Spiele laufen komplett **im Browser**. Der Server speichert nur Punkte und Ergebnisse.
-- Die **Bestenlisten** sieht jeder Nutzer der Instanz, mit Namen.
-- Bei Schach zählt die Bestenliste die **Siege gegen Computer und KI-Modelle**. Partien zu zweit zählen nicht.
-- Eine Schachpartie endet mit **Matt oder Patt**. Andere Remis-Regeln (50 Züge, Wiederholung) kennt das Spiel noch nicht. Wenn nichts mehr geht: **Neue Partie**.
-- Die Minigames brauchen eine **Tastatur**. Auf dem Handy lassen sie sich noch nicht steuern.
-- Jeder Zug eines KI-Modells ist eine kleine Anfrage an das Modell. Bei bezahlten Modellen kostet das ein paar Cent pro Partie.
+### Bestenliste
+- Neben dem Spielfeld steht die **Bestenliste** des Spiels: die besten 10, mit Platz, Benutzername und Punkten.
+- Jeder Benutzer steht dort nur einmal, mit seinem besten Ergebnis.
+- Gibt es noch keine Einträge, steht dort **Noch keine Scores — sei der Erste!**
+- Am Ende jeder Runde wird dein Ergebnis gespeichert und die Liste neu geladen. Ist es dein bisher bestes,
+  erscheint oben **Persönlicher Rekord!** mit einem Stern.
 
-**🔗 Passt dazu:** LLM & Modelle · Buddy
+## Gut zu wissen
+- Gespielt wird mit der Tastatur. Eine Steuerung per Touch oder Maus im Spielfeld gibt es nicht.
+- Gespeichert wird nur, wenn eine Runde wirklich endet. Schließt du das Spiel vorher, zählt die Runde nicht.
+- Bei **Space Invaders** beginnt nach einer komplett abgeschossenen Welle das Spiel von vorn. Dein Punktestand
+  fällt dabei auf 0 und wird nicht gespeichert.
+- Die Bestenliste ist für alle angemeldeten Benutzer dieses HydraHive gleich. Andere sehen also deinen
+  Benutzernamen und dein bestes Ergebnis.
+- Unrealistisch hohe Punktzahlen nimmt der Server nicht an.
+- Minigames hat keine Agenten-Werkzeuge. Buddy und Agenten können nicht für dich spielen und deine Punkte nicht
+  abfragen.
 
-*Stand: HydraHive 2 (Beta), 29.09.2026*
+*Stand: Minigames 1.0.6, 22.11.2026*
 
 ---
-*Quelle: HydraHive-Handbuch im Discord. Stand siehe oben; einzelne Details können sich seitdem geändert haben.*
+*Quelle: In-App-Hilfe von HydraHive (Modul-Repo `minigames/frontend/help/de/minigames.md`). Korrekturen bitte dort.*

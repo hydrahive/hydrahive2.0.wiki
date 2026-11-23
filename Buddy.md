@@ -90,4 +90,4 @@ Tippe einen dieser Befehle als Nachricht:
 - **Kontext pflegen**: Was Buddy dauerhaft wissen soll (dein Name, Vorlieben, Projektumfeld), gehört in den **Kontext**-Tab — dann musst du es nicht in jeder Nachricht wiederholen.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/buddy.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/buddy.md`). Korrekturen bitte dort.*

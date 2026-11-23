@@ -37,4 +37,4 @@ verwaltest sie hier.
   Probleme; weniger ist wartungsärmer.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/plugins.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/plugins.md`). Korrekturen bitte dort.*

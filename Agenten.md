@@ -69,4 +69,4 @@ HydraHive2 kennt drei Agent-Typen:
   - Spezialisten mit einem Template „auf Abruf“ (z. B. Security) nehmen nur Reviews an: `task_type="review"` plus `on_demand_reason`.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/agents.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/agents.md`). Korrekturen bitte dort.*

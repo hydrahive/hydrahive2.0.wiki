@@ -37,4 +37,4 @@ passiert, ohne dass du zusehen musst.
   ein günstigeres reicht meist und spart Kosten.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/zahnfee.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/zahnfee.md`). Korrekturen bitte dort.*

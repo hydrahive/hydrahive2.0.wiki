@@ -39,4 +39,4 @@ Im Bericht stehen weder dein Benutzername noch Passwörter oder Schlüssel. Ein 
 - Jeder Nutzer hat seinen eigenen Hilfe-Assistenten mit eigenem Verlauf. Er erscheint nicht in der Agentenliste.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/helpdesk.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/helpdesk.md`). Korrekturen bitte dort.*

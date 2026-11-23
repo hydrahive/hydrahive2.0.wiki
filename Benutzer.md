@@ -69,4 +69,4 @@ Login.
 - **Starke Passwörter** vergeben, besonders für Admin-Konten.
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/users.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/users.md`). Korrekturen bitte dort.*

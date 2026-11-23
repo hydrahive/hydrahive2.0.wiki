@@ -54,4 +54,4 @@ Der System-Tab ist deine **Diagnose-Zentrale**. Hier siehst du auf einen Blick o
 - **Auto-Refresh ausnutzen** — mehrere Browser-Tabs auf System öffnen tracked nichts zusätzlich, ein Tab reicht
 
 ---
-*Quelle: In-App-Hilfe von HydraHive (`frontend/src/i18n/help/de/system.md`). Dieser Text wird aus dem Repo übernommen – Korrekturen bitte dort.*
+*Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/system.md`). Korrekturen bitte dort.*
