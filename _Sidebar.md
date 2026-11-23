@@ -33,6 +33,7 @@
 - [[Home Assistant|Home-Assistant]]
 - [[Voice|Voice]]
 - [[VoIP|VoIP]]
+- [[Websuche|Websuche]]
 
 **🗂️ Organisieren & Alltag**
 - [[Aufgaben|Aufgaben]]

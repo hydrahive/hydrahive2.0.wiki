@@ -44,6 +44,7 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 - [[🏠 Home Assistant|Home-Assistant]]
 - [[🎙️ Voice|Voice]]
 - [[☎️ VoIP|VoIP]]
+- [[🔎 Websuche|Websuche]]
 
 ## 🗂️ Organisieren & Alltag
 - [[✅ Aufgaben|Aufgaben]]
