@@ -26,6 +26,7 @@
 - [[Teamchat|Teamchat]]
 - [[Butler|Butler]]
 - [[Credentials|Credentials]]
+- [[Vault|Vault]]
 - [[Freigaben & Gruppen|Freigaben-und-Gruppen]]
 - [[Föderation|Foederation]]
 - [[Home Assistant|Home-Assistant]]

@@ -37,6 +37,7 @@ Module wie Atelier oder Haushaltsbuch sind **optional**. Der Admin installiert s
 - [[💬 Teamchat|Teamchat]]
 - [[🤵 Butler|Butler]]
 - [[🔐 Credentials|Credentials]]
+- [[🔒 Vault|Vault]]
 - [[🔑 Freigaben & Gruppen|Freigaben-und-Gruppen]]
 - [[🌐 Föderation|Foederation]]
 - [[🏠 Home Assistant|Home-Assistant]]
