@@ -29,6 +29,7 @@
 - [[Vault|Vault]]
 - [[Freigaben & Gruppen|Freigaben-und-Gruppen]]
 - [[Föderation|Foederation]]
+- [[Discord-Serververwaltung|Discord-Serververwaltung]]
 - [[Home Assistant|Home-Assistant]]
 - [[Voice|Voice]]
 - [[VoIP|VoIP]]
