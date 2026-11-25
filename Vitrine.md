@@ -96,6 +96,43 @@ der Server wieder unsichtbar. Gefundene Geräte koppelst du mit **Koppeln**. Fra
 tippst du ihn auf der Tastatur ein und drückst Enter. **Entfernen** löst ein Gerät wieder, es muss dann neu
 gekoppelt werden.
 
+### Arbeitsplätze
+Hängt neben dem Gehäuse-Display ein normaler Bildschirm an einer eigenen Grafikkarte (zum Beispiel ein Fernseher),
+kann der Rechner zwei Arbeitsplätze haben: die Vitrine auf dem Gehäuse-Display und einen zweiten Arbeitsplatz
+mit eigenem Bildschirm, Ton, Tastatur und Maus. Ist so ein Bildschirm angeschlossen, zeigt die Karte **Zweiter
+Arbeitsplatz** den Hinweis „Zweiter Bildschirm erkannt – als eigenen Arbeitsplatz einrichten?“.
+- Die Vitrine läuft immer, auch wenn ein Bildschirm angeschlossen ist. Solange noch keine Zuordnung gespeichert ist,
+  bleibt der Bildschirm an und zeigt eine Erweiterung der Vitrine-Oberfläche, aber noch keine eigene Anmeldung. Ordne
+  die Geräte zu und klicke **Übernehmen**, dann **Zweiten Arbeitsplatz einschalten**.
+- Die Vitrine liest Grafikkarten, Bildschirme, Ton und Eingabegeräte selbst aus und schlägt eine Zuordnung vor: Das
+  USB-Display und eine Grafikkarte ohne Bildschirm bleiben bei der **Vitrine**, die Grafikkarte mit dem Bildschirm und
+  ihr Ton gehen an **Zweiter Arbeitsplatz**.
+- Bei Tastatur und Maus rät die Vitrine nicht, wenn sie es nicht sicher weiß. Dann steht dort „– bitte wählen –“ und
+  du ordnest sie selbst zu.
+- Jedes Gerät lässt sich in der Liste umstellen. **Übernehmen** speichert die Zuordnung. Das geht erst, wenn jedes
+  Gerät zugeordnet ist, das USB-Display bei der Vitrine bleibt und jeder Arbeitsplatz genau eine eigene Grafikkarte hat.
+- Fehlt das USB-Display, gibt es nur eine Grafikkarte oder keinen angeschlossenen Bildschirm, zeigt die Karte den Grund
+  statt der Auswahl.
+- **Zweiten Arbeitsplatz einschalten** (erscheint nach dem Übernehmen) stellt den Rechner um. Vorher fragt die Vitrine
+  nach: Beide Bildschirme werden kurz schwarz. Danach meldet sich die Vitrine wie gewohnt selbst an, am zweiten
+  Bildschirm erscheint ein normaler Anmeldebildschirm. Dafür richtet die Vitrine im Hintergrund einen anderen
+  Anmeldedienst (lightdm) ein. Rechner mit nur einem Arbeitsplatz bekommen ihn nie.
+- Vor dem Umschalten sichert die Vitrine die betroffenen Einstellungen. Klappt etwas nicht, stellt sie den Stand von
+  vorher sofort wieder her, spätestens aber nach 5 Minuten von selbst, auch wenn das Umschalten hängen bleibt.
+- **Zweiten Arbeitsplatz ausschalten** stellt den Stand von vorher wieder her (ein Arbeitsplatz, bisheriger
+  Anmeldedienst).
+- Solange der zweite Arbeitsplatz an ist, ändern Updates der Vitrine nichts an der Anmeldung.
+- Ist eine Zuordnung gespeichert und der Bildschirm angeschlossen, schaltet jede Installation und jedes Update der
+  Vitrine den zweiten Arbeitsplatz selbst ein, mit derselben Sicherung und Rücknahme wie beim Knopf. Das Ergebnis
+  steht danach in der Karte.
+- Hast du den zweiten Arbeitsplatz mit **Zweiten Arbeitsplatz ausschalten** bewusst ausgeschaltet, bleibt er auch nach
+  Updates aus, bis du ihn wieder einschaltest. **Übernehmen** ändert daran nichts.
+- Am zweiten Arbeitsplatz startet nach der Anmeldung der normale Desktop des Rechners (zum Beispiel Lubuntu). Die
+  Vitrine liest ihn aus dem System. Wer eine andere Sitzung möchte, wählt sie im Anmeldebildschirm oben rechts; der
+  Anmeldebildschirm merkt sich diese Wahl für den Nutzer und nimmt sie beim nächsten Mal wieder.
+- Wird die Vitrine deinstalliert, schaltet sie den zweiten Arbeitsplatz vorher aus.
+- Bluetooth-Geräte hängen am Funkchip des Rechners und bleiben bei der Vitrine.
+
 ## Mit Buddy und Agenten
 
 Die Vitrine bringt das Werkzeug `display_message` mit. Es ist nicht automatisch an: Du gibst es einem Agenten
@@ -121,8 +158,11 @@ schalten. Einblendungen sind reiner Text. Zu lange Texte werden mit „…“ ge
 - Fehler aus HydraHive erscheinen höchstens alle 10 Minuten je Quelle und höchstens 6 pro Stunde.
 - Die Status-Leiste unten zeigt den Zustand von HydraHive, Last, Arbeitsspeicher, GPU-Temperatur, laufende
   Agenten und Fehler der letzten Stunde, soweit verfügbar.
-- Die Statuszentrale per Maus wird bei der Installation nur eingerichtet, wenn kein normaler Monitor am Rechner
-  hängt und Firefox und der Anmeldebildschirm SDDM vorhanden sind.
+- Der Browser der Statuszentrale erreicht nur die Seiten der Vitrine. Diese Sperre gilt nur für ihn: Alle anderen
+  Benutzer am Rechner, auch am zweiten Arbeitsplatz, surfen mit Firefox ganz normal. Eine Sperre aus älteren
+  Versionen (bis 0.18.1), die für alle galt, entfernt das Update; eigene Firefox-Richtlinien bleiben unangetastet.
+- Die Statuszentrale per Maus wird bei der Installation eingerichtet, wenn Firefox und der Anmeldebildschirm SDDM
+  vorhanden sind, auch wenn ein normaler Monitor am Rechner hängt (siehe **Arbeitsplätze**).
 - Die Beleuchtung braucht OpenRGB und einen unterstützten Licht-Chip. Fehlt das, steht dort „Noch kein Stand vom
   Vitrine-Dienst (OpenRGB fehlt oder Dienst startet).“ oder „Beleuchtung nicht gefunden“. Die übrige Vitrine
   läuft trotzdem.
@@ -131,7 +171,7 @@ schalten. Einblendungen sind reiner Text. Zu lange Texte werden mit „…“ ge
 - „Die Einstellungen der Vitrine konnten nicht geladen werden.“: Die Seite hat keine Verbindung zum Modul.
   Seite neu laden.
 
-*Stand: Vitrine 0.17.3, 22.11.2026*
+*Stand: Vitrine 0.18.2, 25.11.2026*
 
 ---
 *Quelle: In-App-Hilfe von HydraHive (Modul-Repo `vitrine/frontend/help/de/vitrine.md`). Korrekturen bitte dort.*
