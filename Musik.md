@@ -1,5 +1,7 @@
 # 🎵 Mediaplayer
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Der Mediaplayer spielt Audio und Video direkt in der App ab: eigene Dateien, im Atelier erzeugte Musik, Szenen-Clips
 und Filme sowie Medien, die ein Agent erzeugt hat. Jedes Projekt hat seine eigene Sammlung. Du schaltest zwischen
 **Audio** und **Video** um, die Musik läuft dabei weiter.

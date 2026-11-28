@@ -1,5 +1,7 @@
 # 📬 Mailbox
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Mailbox ist das Webmail von HydraHive. Du liest und schreibst Mails aus mehreren Konten an einer Stelle. Jede Mail
 wird zusätzlich im lokalen Archiv abgelegt. Wird sie später auf dem Mailserver gelöscht, bleibt die Kopie erhalten
 und ist weiter durchsuchbar. Auf Wunsch dürfen Agenten in freigegebenen Konten suchen, lesen und Entwürfe anlegen.

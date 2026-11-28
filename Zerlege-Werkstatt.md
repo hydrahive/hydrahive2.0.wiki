@@ -1,5 +1,7 @@
 # 🔬 Zerlege-Werkstatt
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Die Zerlege-Werkstatt untersucht Windows-Programme, Android-Apps, Linux-Programme, Firmware und passive
 Netzwerk-Mitschnitte, die dir gehören oder die du ausdrücklich untersuchen darfst. Sie arbeitet nur statisch und
 offline: Keine Datei wird gestartet, keine App installiert und kein Live-Verkehr mitgeschnitten. Das hilft dir,

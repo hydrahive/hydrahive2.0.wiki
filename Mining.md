@@ -1,5 +1,7 @@
 # ⛏️ Mining
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Mining verwaltet deine GPU-Rechner im eigenen Netz und lässt jeden auf dem Coin schürfen, der bei Kryptex gerade am meisten einbringt.
 Die Seite zeigt die aktuellen Erträge je Coin, den Zustand jedes Rechners und einen Verlauf.
 Das hilft allen, die mehrere Rechner mit Grafikkarten betreiben und nicht selbst ständig umschalten wollen.

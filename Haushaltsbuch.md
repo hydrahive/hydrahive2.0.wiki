@@ -1,5 +1,7 @@
 # 💶 Haushaltsbuch
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Haushaltsbuch ist ein gemeinsames Finanzbuch für dich und die Menschen, mit denen du wirtschaftest.
 Du erfasst Buchungen oder importierst Kontoauszüge, lässt dir Kategorien vorschlagen und behältst Budgets,
 feste Zahlungen und die Entwicklung deines Geldes im Blick. Die Daten bleiben in HydraHive und sind mit deiner

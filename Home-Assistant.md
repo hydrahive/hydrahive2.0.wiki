@@ -1,5 +1,7 @@
 # 🏠 Home Assistant
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Modul verbindet HydraHive mit deinem Home Assistant. Du siehst deine Geräte mit ihrem aktuellen Zustand und
 schaltest Lampen, Schalter und Ventilatoren, ohne die Home-Assistant-App zu öffnen. Auf Wunsch fragt auch dein Agent
 Zustände ab oder steuert Geräte für dich.

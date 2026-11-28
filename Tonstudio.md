@@ -1,5 +1,7 @@
 # 🎚️ Tonstudio
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Im Tonstudio lässt du kurze Musikstücke und ganze Songs von einer KI erzeugen, lädst eigene Audiodateien hoch und
 hörst alles in einer Bibliothek an. Alles gehört zu einem Projekt. Es hilft allen, die für ein Projekt Musik
 brauchen, etwa für einen Film, ein Hörspiel oder einfach zum Ausprobieren.

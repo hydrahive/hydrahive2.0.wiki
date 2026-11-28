@@ -1,5 +1,7 @@
 # 🗺️ Diagramme
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Mit dem Modul Diagramme zeichnen Agenten dir einen Ablauf, den Aufbau eines Systems, eine Datenbank oder eine
 Zeitleiste als interaktives Bild. Lange Textlisten werden so zu einem Überblick, den man auf einen Blick versteht.
 Jedes Diagramm wird gespeichert und liegt danach in deiner Sammlung.

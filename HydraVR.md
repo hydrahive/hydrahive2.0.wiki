@@ -1,5 +1,7 @@
 # 🥽 HydraVR
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Dieses Modul verbindet die App HydraVR auf einer Meta Quest mit deinem HydraHive-Zugang. Du koppelst die Brille
 einmal per QR-Code. Danach können deine Agenten auf deiner Brille etwas sagen, Hinweise zeigen, Apps öffnen und Film
 oder Musik steuern.

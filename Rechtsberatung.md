@@ -1,5 +1,7 @@
 # ⚖️ Rechtsberatung
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 **Keine Rechtsberatung. Bei Fristen, Klagen und Unsicherheit: Anwalt oder Beratungsstelle.**
 
 Recht hilft dir, einen eigenen Fall zu verstehen und vorzubereiten. Du liest Bundesgesetze im amtlichen Wortlaut,

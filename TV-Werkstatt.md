@@ -1,5 +1,7 @@
 # 📺 TV-Werkstatt
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Die TV-Werkstatt baut für Fernseher mit Android TV oder Google TV einen eigenen, geprüften Startbildschirm und
 schiebt ihn auf das Gerät. Sie kann vorinstallierte Werbe- und Tracking-Apps abschalten, selbst installierte Apps
 verwalten und Zusätze aus einem Katalog bauen. Alles Fremde läuft in einem abgeschotteten Bereich auf dem Server.

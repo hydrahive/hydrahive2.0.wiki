@@ -1,5 +1,7 @@
 # 🎮 Game Studio
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Game Studio macht aus einer Spielidee ein eigenes Projekt mit Workspace. Du beschreibst das Spiel in vier kurzen
 Schritten, wählst Godot, Unreal Engine oder Unity und öffnest den Workspace danach über eine Samba-Freigabe in deiner
 Engine. Für Unreal legt das Game Studio auf Wunsch gleich ein spielbares Starterprojekt an.

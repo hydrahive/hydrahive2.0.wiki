@@ -1,5 +1,7 @@
 # 📓 Notizbuch
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Notizbuch ist ein einfacher Platz für Texte und Gedanken: Ideen, Anleitungen, Listen.
 Du schreibst in Markdown und kannst dir die formatierte Fassung jederzeit ansehen.
 Deine Notizen sieht nur du.

@@ -1,5 +1,7 @@
 # ✒️ Storyteller
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Storyteller ist deine Schreibwerkstatt für Romane, Geschichten, Sach- und Lernbücher.
 Die KI hilft beim Schreiben, aber sie legt nur Vorschläge ab – du entscheidest, was ins Buch kommt.
 Ein Buch gehört immer zu einem Projekt, und alle mit Schreibrecht im Projekt können daran arbeiten.

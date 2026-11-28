@@ -1,5 +1,7 @@
 # 🖼️ Vitrine
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 > Nur für eine bestimmte Hardware: Die Vitrine steuert ein USB-Display im Rechnergehäuse, das
 > ArtInChip-Display (USB-Kennung 33c3:0e02), wie es zum Beispiel im Cooler Master MasterFrame 360 Stage LCD
 > steckt. Ohne dieses Display zeigt die Vitrine nichts an.

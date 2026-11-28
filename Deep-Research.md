@@ -1,5 +1,7 @@
 # 🔭 Deep Research
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Deep Research beantwortet eine Frage nicht in einem Satz, sondern recherchiert sie im Web in mehreren Runden. Am
 Ende steht ein ausführlicher, bebilderter Bericht auf Deutsch, der seine Quellen direkt am jeweiligen Fakt nennt.
 Das hilft bei Überblicken, Vergleichen, Kaufberatungen, Anleitungen und Faktenchecks.

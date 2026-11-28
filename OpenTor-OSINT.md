@@ -1,5 +1,7 @@
 # 🧅 OpenTor OSINT
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 OpenTor OSINT ist ein streng begrenztes Recherche-Werkzeug für defensive Fragen: Taucht die eigene Firma,
 ein Datenleck oder eine bekannte Angreifer-Gruppe auf Seiten im Tor-Netz auf? Es kann im Tor-Netz suchen und
 einzelne Seiten als Text lesen, mehr nicht. Es hilft Menschen, die Sicherheitsvorfälle untersuchen oder die

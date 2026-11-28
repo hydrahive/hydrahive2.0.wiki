@@ -1,5 +1,7 @@
 # 🎮 Minigames
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Minigames ist eine Sammlung kleiner Browser-Spiele: **Snake**, **Space Invaders** und **Frogger**. Die Spiele
 starten mit einem Klick, ohne Einrichtung. Deine Punkte landen in einer gemeinsamen **Bestenliste**.
 

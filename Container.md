@@ -1,5 +1,7 @@
 # 📦 Container
 
+> 🧩 **Optionales Zusatz-Modul** – bei neuen Installationen aus. Der Admin schaltet es unter **System → Erweiterungen** zu.
+
 ## Was ist das?
 
 Container sind **leichtgewichtige, abgeschottete Dienste** — ähnlich wie VMs,

@@ -1,5 +1,7 @@
 # 🖥️ Virtuelle Maschinen
 
+> 🧩 **Optionales Zusatz-Modul** – bei neuen Installationen aus. Der Admin schaltet es unter **System → Erweiterungen** zu.
+
 ## Was ist das?
 
 Hier betreibst du **vollwertige virtuelle Computer** direkt auf dem HydraHive-

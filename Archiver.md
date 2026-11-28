@@ -1,5 +1,7 @@
 # 💾 Archiver
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Der Archiver ist ein Datenträger-Manager für USB-Laufwerke am Server. Er kopiert den Inhalt einer alten Festplatte in
 ein Projekt oder ein ganzes Projekt auf eine Festplatte. Dazu kann er Laufwerke einhängen, ihren Zustand prüfen und
 kaputte Dateisysteme reparieren. Er hilft allen, die alte Platten sichern oder Projekte auf eine Platte mitnehmen wollen.

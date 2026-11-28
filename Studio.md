@@ -1,5 +1,7 @@
 # 🎬 Studio
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Im Studio entsteht aus einer Idee Schritt für Schritt ein Film: mit Bildern, Bewegung, Musik, Erzählstimme und
 Untertiteln. Der geführte Weg bringt dich in fünf Schritten ans Ziel. Für alles Feinere gibt es die Profi-Ansicht mit
 Drehbuch, Zeitleiste, Mischpult, Untertiteln und Ausgabe.

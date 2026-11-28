@@ -1,5 +1,7 @@
 # 🧪 Hydra-Labor
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Im Hydra-Labor arbeitet ein eigener Agent am Code von HydraHive, und zwar in einem abgeschotteten Container.
 Deinen Server und dein Heimnetz erreicht er von dort nicht. Du siehst das Ergebnis als Probe im Browser und kannst
 Änderungen und Fehler über dein GitHub-Konto einreichen. Das hilft allen, die HydraHive verbessern wollen, ohne Git

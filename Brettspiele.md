@@ -1,5 +1,7 @@
 # ♟️ Brettspiele
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Brettspiele bringt klassische Brettspiele direkt in HydraHive. Heute gibt es **Schach**. Du spielst zu zweit an
 einem Gerät, gegen den eingebauten Computer oder gegen ein KI-Modell, das du selbst auswählst. Das ist gut für
 eine Pause oder um zu sehen, wie gut ein Modell Schach spielt.

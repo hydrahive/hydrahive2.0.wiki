@@ -1,5 +1,7 @@
 # 🩺 Meine Akte
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 **Meine Akte** ist deine persönliche, strukturierte Patientenakte. Du pflegst darin Diagnosen, Medikamente, Laborwerte, Allergien, Arztbesuche und Dokumente. Du kannst die Gesundheitsakte deiner Krankenkasse importieren und Verläufe aus Apple Health ansehen.
 
 > Wichtig: Die Akte ist ein Ablage- und Übersichts-Werkzeug, kein Diagnose-System. Sie ersetzt keine ärztliche Beratung.

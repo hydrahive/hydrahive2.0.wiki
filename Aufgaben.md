@@ -1,5 +1,7 @@
 # ✅ Aufgaben
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Aufgaben ist eine einfache Aufgabenliste. Anders als ein Gedanke im Chat bleibt eine Aufgabe erhalten, auch wenn
 du einen neuen Chat beginnst. Du kannst Aufgaben selbst anlegen und abhaken. Dein Agent kann das ebenfalls, zum
 Beispiel wenn du im Gespräch sagst „das machen wir später“.

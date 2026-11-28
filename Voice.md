@@ -1,5 +1,7 @@
 # 🎙️ Voice
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Voice verbindet eine Voicebox (Home Assistant Voice PE) mit HydraHive.
 Du sagst „OK Nabu …“, HydraHive erkennt deine Sprache, ein KI-Agent antwortet, und die Box spricht die Antwort.
 Auf der Seite **Voicebox** siehst du den Verlauf, kannst auch tippen und stellst Box, Sprachmodell und Stimme ein.

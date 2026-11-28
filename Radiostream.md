@@ -1,5 +1,7 @@
 # 📻 Radiostream
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Radiostream macht aus deiner Musiksammlung auf dem NAS einen eigenen Radiosender. Das Modul liest die Sammlung
 ein, spielt daraus rund um die Uhr ein Programm und stellt eine eigene Seite zum Zuhören bereit, für die niemand
 ein HydraHive-Konto braucht. Es hilft allen, die ihre Musik zu Hause und unterwegs als Radio hören wollen.

@@ -1,5 +1,7 @@
 # 🎨 Atelier
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Atelier ist eine Medienwerkstatt mit KI. Hier entstehen Bilder, kurze Videoclips, Musik und ganze Kurzfilme,
 alles in einem Projekt. Eigene Figuren mit Steckbrief und Referenzbildern sorgen dafür, dass dieselbe Figur in vielen
 Bildern gleich aussieht.

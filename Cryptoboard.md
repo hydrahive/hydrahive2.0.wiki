@@ -1,5 +1,7 @@
 # 📈 Cryptoboard
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Cryptoboard zeigt dir Kurse, Charts und News zu Kryptowährungen. Dazu führst du ein eigenes Trade-Logbuch,
 aus dem das Cryptoboard Bestände, Gewinn und Verlust in Euro berechnet, und du siehst die Bestände deiner
 Wallet-Adressen. Es liest nur: Es handelt nicht, es sendet nichts und es braucht keine privaten Schlüssel.

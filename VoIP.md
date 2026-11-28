@@ -1,5 +1,7 @@
 # ☎️ VoIP
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 VoIP verbindet HydraHive mit deiner FRITZ!Box oder einer anderen SIP-Anlage. HydraHive meldet sich dort wie ein
 IP-Telefon an, nimmt Anrufe mit einer Ansage oder dem KI-Telefon-Assistenten an und ruft auf Knopfdruck selbst an.
 Das Modul ist noch in Entwicklung – einige Bereiche zeigen schon ihren Platz, haben aber noch keinen Inhalt.

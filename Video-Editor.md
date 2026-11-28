@@ -1,5 +1,7 @@
 # ✂️ Video-Editor
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Der Video-Editor ist ein Schnittplatz direkt im Browser. Du nimmst ein Video aus deinem Projekt, schneidest die
 guten Stellen heraus, legst Musik oder Ton darunter und exportierst das Ergebnis als neue MP4-Datei. Das Original
 bleibt dabei unverändert.

@@ -1,5 +1,7 @@
 # ✨ Vibe
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Mit Vibe beschreibst du in einfachen Worten, was für eine App du willst. Ein eigener Agent baut sie in einem
 abgeschotteten Container, und du siehst das Ergebnis direkt neben dem Chat. Jeder Schritt wird gespeichert, sodass du
 jederzeit zu einem früheren Stand zurückkannst. Vibe hilft allen, die eine kleine App ausprobieren wollen, ohne selbst

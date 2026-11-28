@@ -1,5 +1,7 @@
 # 🎬 Mediacenter
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Mediacenter durchsucht deinen Indexer **Treasure Maps**, prüft jeden Treffer nach festen Regeln und
 übergibt deine Auswahl an **SABnzbd** zum Herunterladen. Filme und Serien kannst du auf Wunsch stattdessen an
 **Radarr** bzw. **Sonarr** übergeben. Zugangsdaten, Treffer und Aufträge gehören jeweils dir allein.

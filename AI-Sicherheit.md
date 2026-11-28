@@ -1,5 +1,7 @@
 # 🛡️ AI-Sicherheit
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 AI-Sicherheit verbindet HydraHive mit dem Open-Source-Scanner AI-Infra-Guard (Tencent Zhuque Lab). Damit prüfst du
 KI-Dienste in deinem eigenen Netz, zum Beispiel einen Modell-Server, auf bekannte Infrastruktur-Schwachstellen.
 Das Modul ist ein Werkzeug für Administratoren.

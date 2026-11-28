@@ -1,5 +1,7 @@
 # 🎫 Tickets
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Tickets ist das interne Ticketsystem deiner HydraHive-Instanz. Jeder Vorgang bekommt eine Nummer, einen Status,
 eine Priorität mit Frist und auf Wunsch ein Team und eine zuständige Person. So geht im Chat nichts mehr verloren.
 Tickets sind **Intern**: Alle angemeldeten Nutzer sehen sie, Außenstehende nicht.

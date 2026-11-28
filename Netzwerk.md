@@ -1,5 +1,7 @@
 # 📡 Netzwerk
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Das Modul Netzwerk zeigt dir, wie es deinem Internet und deinem Heimnetz geht. Es misst jede Minute selbst und
 liest eine UniFi Dream Machine und eine FRITZ!Box aus. Wenn etwas nicht läuft, hast du Zahlen, die das belegen,
 zum Beispiel für die Störungsmeldung beim Anbieter.

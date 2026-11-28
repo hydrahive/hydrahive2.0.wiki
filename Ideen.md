@@ -1,5 +1,7 @@
 # 💡 Ideen
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Unter **Ideen** hältst du jede Idee einzeln fest: mit Kopfzeile, Beschreibung, Projekt und Status. Ausarbeiten
 kannst du sie später, allein oder mit einem Agenten. Agenten lesen deine Ideen und schreiben Anmerkungen daneben,
 deinen Text ändern sie nicht.

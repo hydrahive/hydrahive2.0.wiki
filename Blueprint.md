@@ -1,5 +1,7 @@
 # ✏️ Blueprint
 
+> 🧩 **Optionales Modul** – nicht automatisch dabei. Der Admin installiert es unter **Einstellungen → Module**.
+
 Blueprint ist eine Zeichenfläche für Ideen. Du ziehst Bausteine auf ein Board, beschriftest und verbindest sie.
 So zeigst du einem Agenten, wie eine Seite aussehen oder ein Ablauf funktionieren soll, statt es mühsam zu
 beschreiben. Umgekehrt kann der Agent dir einen Entwurf aufs Board legen, den du übernimmst oder verwirfst.
