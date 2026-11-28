@@ -64,6 +64,7 @@
 - [[OpenTor OSINT|OpenTor-OSINT]]
 
 **🖥️ Server & Betrieb**
+- [[Hardware und Ausbaustufen|Hardware-und-Ausbaustufen]]
 - [[System|System]]
 - [[Admin-Cockpit|Admin-Cockpit]]
 - [[Benutzer|Benutzer]]
