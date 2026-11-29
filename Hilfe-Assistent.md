@@ -38,5 +38,7 @@ Im Bericht stehen weder dein Benutzername noch Passwörter oder Schlüssel. Ein 
 - Steht etwas nicht im Handbuch, sagt er das und verweist auf unseren Discord.
 - Jeder Nutzer hat seinen eigenen Hilfe-Assistenten mit eigenem Verlauf. Er erscheint nicht in der Agentenliste.
 
+![Beispielbild: leere Ansicht](bilder/beispiel-leer.webp)
+
 ---
 *Quelle: In-App-Hilfe von HydraHive (Kern-Repo `frontend/src/i18n/help/de/helpdesk.md`). Korrekturen bitte dort.*
