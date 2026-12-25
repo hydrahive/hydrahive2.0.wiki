@@ -12,7 +12,7 @@ gehört zu einem Projekt.
 2. Öffne das **Tonstudio** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Medienstudio**).
 3. Oben links schaltest du zwischen **Studio** und **Bibliothek** um. Die Seite merkt sich, wo du zuletzt warst.
 4. Wähle unter **Projekt** dein Projekt. Hast du noch keins, lege zuerst unter **Projekte** eines an.
-5. **Musik anhören:** Klicke im **Studio** auf **MIDI öffnen**, wähle eine Datei und dann **Abspielen**.
+5. **Musik anhören:** Klicke im **Studio** auf **Datei öffnen**, wähle eine Datei und dann **Abspielen**.
    Umbauen kannst du gleich danach: Zieh auf der Zeitachse einen Block an eine andere Stelle.
 6. **Musik erzeugen:** Schreib in der **Bibliothek** rechts unter **Clip erzeugen** einen Stil oder eine Beschreibung
    und klicke auf **Erzeugen**. Ist der Clip fertig, steht dort „Fertig: …“ und er erscheint in der Mitte.
@@ -21,8 +21,8 @@ gehört zu einem Projekt.
 
 ## Das Studio
 
-### MIDI öffnen und sichern
-- **MIDI öffnen** liest eine Datei mit der Endung .mid, .midi oder .kar. Du kannst sie auch einfach in das Fenster
+### Dateien öffnen, MIDI sichern
+- **Datei öffnen** liest eine MIDI-Datei mit der Endung .mid, .midi oder .kar. Du kannst sie auch einfach in das Fenster
   ziehen. Daraus entsteht ein neuer Song, die Originaldatei wird im Projekt abgelegt.
 - Danach zeigt ein Bericht, wie viele Spuren und Noten übernommen wurden, was nicht übernommen oder angepasst wurde und
   ob in der Datei ein Urheberhinweis steht. Der Hinweis bleibt am Song und steht auch in jeder gesicherten MIDI-Datei.
@@ -31,6 +31,61 @@ gehört zu einem Projekt.
 - **MIDI sichern** oben rechts lädt den ganzen Song als MIDI-Datei herunter, der gleiche Knopf in einer Spur nur diese
   Spur. Lautstärke, Panorama, Stumm und Solo stehen nicht in der Datei. Eigene Klangbänke auch nicht: Andere Programme
   spielen dann ihren eigenen Klang.
+
+### Noten als MusicXML öffnen
+Derselbe Knopf **Datei öffnen** liest auch Noten aus anderen Notenprogrammen: MusicXML mit der Endung .musicxml, .xml oder .mxl. Hineinziehen geht auch.
+
+- Übernommen werden Spuren mit Namen und Klang, alle Noten, Taktarten, die Tonart, Tempo, Akkordsymbole, Lautstärkezeichen und Titel. Proben-Marken
+  werden Abschnitte.
+- **Wiederholungen und Häuser** spielt das Studio aus: Aus zweimal vier Takten werden acht.
+- Bei transponierenden Instrumenten wie der Klarinette stehen Noten, Akkorde und Tonart so da, wie sie klingen.
+- **sfz** und ähnliche Akzente treffen nur ihre Note, nach **fp** geht es leise weiter. An- und Abschwellen (Gabeln) spielt das Studio nicht nach.
+- Lautstärke und Panorama je Instrument kommen nicht mit, dafür gibt es das Mischpult.
+- Nicht übernommen werden Liedtext, Vorschlagsnoten, Verzierungen, Bögen und Sprünge wie Da Capo oder Coda. Der Bericht zählt auf, was fehlt.
+- Die Datei wird nur in deinem Browser gelesen und nicht im Projekt abgelegt. Heb sie auf, wenn du sie noch brauchst.
+- Grenzen: 48 MB entpackt, 64 Stimmen, 100.000 Noten. Dateien, die auf fremde Dateien verweisen, öffnet das Studio aus Sicherheitsgründen nicht.
+- Sicherst du einen Song als MusicXML und öffnest ihn wieder, bleiben die Töne gleich. Klingen in einem System mehr als zwei Stimmen zugleich, kürzt
+  schon das Notenblatt einzelne Längen. Anschlagstärken, Regler und Mischung stehen nicht in den Noten.
+
+### Exportieren
+**Exportieren** oben rechts macht aus dem Song eine Audiodatei oder ein Paket mit Einzelspuren zum Herunterladen.
+
+- **Was du bekommst**: **Eine Datei** ist der fertige Mix. **Paket (ZIP)** enthält dazu jede Spur einzeln, siehe unten.
+- **Name der Datei** ist der Songtitel, bis du ihn änderst. Unter **Umfang** nimmst du den ganzen Song samt Ausklang oder
+  **Nur der Loop**. Dafür muss im Taktlineal ein Loop stehen.
+- **Format**: **WAV** ist unverändert und groß, **FLAC** klingt genauso und ist meist kleiner, beide mit 16 oder 24 Bit.
+  **MP3** ist klein, mit 192, 256 oder 320 kbit/s. Die **Abtastrate** ist 44,1 oder 48 kHz.
+- **Lautheit**: **Wie im Mischpult** lässt die Lautstärke, wie sie ist. **Auf Zielwert bringen** macht den ganzen Song lauter
+  oder leiser, bis er den Zielwert hat. Es ist derselbe Wert wie im Mischpult, du kannst ihn hier ändern. Sehr laute Stellen
+  fängt ein Limiter ab.
+- Datei oder Paket, Format, Auflösung, Abtastrate und Lautheit merkt sich der Browser fürs nächste Mal.
+- **Export starten** zeigt fünf Schritte mit einem Balken, beim Paket sechs. Mit **Im Hintergrund weiter** arbeitest du am Song weiter, der Knopf
+  oben zeigt dann, wie weit der Export ist. Die Seite muss offen bleiben: Verlässt du sie, fragt der Browser nach.
+  **Abbrechen** geht jederzeit.
+- Fehlen Dateien, steht da, welche und auf welcher Spur. **Trotzdem exportieren** lässt sie weg.
+- Am Ende stehen Länge, Lautheit und höchste Spitze da. Übersteuert die Datei oder ist der Zielwert verfehlt, sagt ein
+  Hinweis, was hilft. Bei MP3 gelten die Werte vor dem Umwandeln, die Datei kann etwas leiser sein. **Herunterladen** holt sie.
+- Unter **Fertige Dateien dieses Projekts** stehen alle Exporte. Jedes Projektmitglied kann sie herunterladen und löschen.
+  Gelöscht ist endgültig. Kommt ein Song in den Papierkorb, verschwinden seine Dateien aus der Liste, bis du ihn wiederherstellst.
+
+**Das Paket** ist eine ZIP-Datei für andere Musikprogramme und den Videoschnitt. Darin liegen:
+
+- `mix`: der fertige Mix, so wie als einzelne Datei. Die gewählte **Lautheit** gilt nur für ihn.
+- `stems`: jede hörbare Spur einzeln, in der Reihenfolge der Spuren, mit ihren Effekten, ihrer Gruppe und ihrem eigenen Hall
+  und Echo. Alle sind genau so lang wie der Mix: Leg sie in einem anderen Programm auf den Anfang, und sie passen zusammen.
+  Summen-Regler und Limiter fehlen darin, zusammen ergeben sie also den Mix, bevor beides wirkt. Stumme Spuren haben keine Datei.
+  Hat eine Gruppe einen Kompressor oder eine Verzerrung, kommen ihre Spuren zusammen als eine Datei.
+- `score.mid`: die Noten aller MIDI-Spuren im gewählten Umfang, auch der stummen. Ohne MIDI-Spuren fehlt sie.
+- `lyrics.md`: der Liedtext, den du unter **Produzieren** geschrieben hast. Ohne eigenen ist es der aus der MIDI-Datei, falls sie einen hat.
+- `markers.json` und `manifest.json`: die Abschnitte mit ihren Zeiten und die Eckdaten des Songs, für andere Programme.
+
+Ein Paket gibt es als WAV oder FLAC, nicht als MP3. Es dauert länger als eine einzelne Datei, weil jede Spur für sich gerechnet
+und hochgeladen wird. Der Fortschritt nennt die Spur. Geht eine Einzelspur über 0 dB, ist sie dort abgeschnitten, und
+das Ergebnis nennt sie. Größer als 6 GB darf ein Paket nicht werden.
+
+Grenzen: Der Server nimmt höchstens 60 Minuten an. Der Browser rechnet im Arbeitsspeicher, deshalb ist auf vielen Geräten
+früher Schluss: bei 48 kHz nach knapp 6 Minuten auf schwachen, nach rund 23 Minuten auf solchen mit 8 GB. Dann hilft es, den Song in Teilen
+über den Loop zu exportieren. Je Projekt passen 100 Dateien und zusammen 10 GB, danach musst du ältere löschen.
 
 ### Song wählen und speichern
 - Unter **Song** wechselst du zu einem anderen Song des Projekts, unter **Titel** benennst du ihn um.
@@ -63,7 +118,8 @@ gehört zu einem Projekt.
 - Wechselst du in die Bibliothek oder auf eine andere Seite, stoppt die Wiedergabe.
 
 ### Einspielen
-- Gespielt und aufgenommen wird immer auf der Spur, die du in der Spurliste gewählt hast.
+- Gespielt und aufgenommen wird immer auf der Spur, die du in der Spurliste gewählt hast. Auf einer MIDI-Spur sind es Noten,
+  auf einer Audiospur das Mikrofon, siehe unten.
 - **Klaviatur:** Der Knopf mit den Tasten öffnet sie ganz unten. Du spielst mit Maus, Finger oder den Buchstaben der
   PC-Tastatur, die passende Taste steht jeweils auf der Klaviatur. **−** und **+** wechseln die Oktave. Solange sie offen
   ist, gehören ihr diese Buchstaben, auch die Tasten zum Teilen oder Verdoppeln von Blöcken.
@@ -84,6 +140,31 @@ gehört zu einem Projekt.
   - **Verzögerung ausgleichen** brauchst du, wenn Eingespieltes hörbar zu spät oder zu früh liegt, zum Beispiel mit
     Bluetooth-Kopfhörern.
 - Im Loop hörst du beim Überlagern und Ersetzen jede Runde ab der nächsten mit.
+
+### Mit dem Mikrofon aufnehmen
+1. **+ Audio** über der Spurliste legt eine leere Audiospur an und wählt sie. Eine vorhandene Audiospur geht genauso.
+2. Setz **Kopfhörer** auf. Über Lautsprecher nimmt das Mikrofon den Song mit auf.
+3. **Aufnahme einstellen** (Regler) zeigt bei einer Audiospur das Mikrofon: Gerät, Mono oder Stereo und drei Filter des Browsers.
+   Lass die Filter für Musik aus. **Mikrofon testen** zeigt den Pegel. Wird er rot, übersteuert es: Dreh leiser.
+4. **Aufnehmen** (oder die Taste R) öffnet das Mikrofon, zählt vor und startet den Song. Beim ersten Mal fragt der Browser, ob
+   er das Mikrofon benutzen darf. Während der Aufnahme wächst auf der Spur ein roter Bereich mit.
+5. Ein weiterer Klick beendet sie, das Mikrofon geht von selbst zu. Die Aufnahme liegt dann als Clip auf der Spur, als ein
+   Schritt zum Rückgängigmachen.
+
+- Was schon auf der Spur lag, bleibt liegen, und beides klingt zusammen. Lösch oder kürz den alten Clip, wenn du ihn nicht mehr willst.
+- Im Loop kommt jeder Durchlauf in eine eigene Datei. Auf der Spur liegt der letzte, die anderen findest du in der Bibliothek.
+  Stoppst du kurz nach dem Sprung zum Anfang, zählt der Durchlauf davor.
+- **Ein- und Ausstieg** gilt auch hier.
+- **Verzögerung ausgleichen:** Liegt die Aufnahme neben dem Takt, nimm zur Probe ein Klatschen zum **Klick** auf und stell den Wert
+  so ein, dass beides zusammenfällt. Liegt es zu spät, höher, zu früh, niedriger. Das hängt vom Gerät ab, mit Bluetooth ist es viel.
+- **Mithören** gibt dein Mikrofon auf die Kopfhörer, leicht verzögert. Es ist jedes Mal wieder aus, wenn du die Seite neu lädst.
+- Lässt sich eine Aufnahme nicht speichern, bleibt sie in diesem Fenster, bis **Noch einmal versuchen** klappt oder du sie
+  verwirfst. Lass die Seite so lange offen.
+- Alle Aufnahmen liegen in der **Bibliothek** des Projekts, auch wenn du den Clip löschst oder die Aufnahme rückgängig machst.
+- **Das Studio schickt Aufnahmen vom Mikrofon keinem Musikmodell.** Unter **Produzieren** fehlen sie in der Vorlage, dort steht dann ein Hinweis.
+  Lädst du eine Aufnahme oder einen Export mit deiner Stimme herunter und als gewöhnliche Datei wieder hoch, erkennt das Studio sie nicht mehr.
+
+Aufnehmen geht nur über HTTPS. Lange Aufnahmen werden in mehrere Dateien geteilt, die nahtlos aneinander liegen.
 
 ### MIDI-Geräte
 - Der Knopf mit dem Kabel öffnet **MIDI-Geräte**. Klicke auf **Geräte suchen** und erlaube den Zugriff im Browser. Das geht in
@@ -148,7 +229,31 @@ gehört zu einem Projekt.
   einfügen. Eingefügt wird an der Abspielstelle, auch in einem anderen Song.
 - Der Stift (**Malen**, Taste B) malt leere Blöcke. Ein Doppelklick auf eine freie Stelle legt einen leeren Takt an.
 
+### Audio-Clips
+Audiospuren zeigen ihre Clips mit Wellenform. Du bedienst sie wie Blöcke, die Datei selbst bleibt immer unverändert.
+- **Verschieben:** Ziehen, auch auf eine andere Audiospur. Mit Strg entsteht eine Kopie, mit Alt rastet nichts ein, Esc bricht ab.
+- **Kürzen:** Am linken oder rechten Rand ziehen. Du kannst den Clip jederzeit wieder aufziehen, höchstens bis zum Ende der Datei.
+- **Tempo ändern:** Zieh den rechten Rand mit Umschalt+Alt. Der Clip wird gedehnt oder gestaucht statt gekürzt, die Tonhöhe
+  bleibt. Möglich sind 50 bis 200 %, der Rand rastet dabei ein. Sind mehrere Clips ausgewählt, bekommen alle dasselbe Tempo.
+  Im Clip steht dann die Prozentzahl vor dem Namen.
+- **An Takte anpassen:** im Rechtsklick-Menü mit der vorgeschlagenen Taktzahl oder im **Inspektor** mit deiner eigenen unter
+  **Takte**. Reicht das Tempo dafür nicht, sagt eine Meldung das, und der Clip bleibt, wie er ist. **Ursprüngliches Tempo** im
+  Menü stellt 100 % wieder her.
+- Solange der neue Klang entsteht, steht unten links „Tempo wird angepasst …“. Bei langen Clips dauert das einige Sekunden.
+- **Blenden:** Zieh die kleinen Griffe oben an den Ecken nach innen. Die schräge Linie zeigt, wie lange der Clip ein- oder ausblendet.
+- **Teilen, kleben, verdoppeln, löschen:** mit denselben Tasten wie bei Blöcken (S, G, D, Entf). Kleben geht, wenn zwei Teile
+  nahtlos aus derselben Datei stammen.
+- **Überblenden:** Schieb zwei Clips einer Spur übereinander und wähle im Rechtsklick-Menü **Clips überblenden**.
+- Das Menü kürzt und blendet auch bis zum Abspielstrich und macht den Clip in Schritten von 1 dB lauter oder leiser.
+- Im **Inspektor** stehen Anfang, Länge, Tempo, Lautstärke und Blenden als Zahlen. Bei mehreren Clips gilt eine Eingabe für
+  alle, beim Anfang rückt der früheste an die Stelle und die anderen behalten ihren Abstand.
+- Steht im Clip „Wellenform lädt …“, klick einmal irgendwo ins Studio: Vorher gibt der Browser den Ton nicht frei. Bei „Datei
+  fehlt“ liegt die Datei nicht mehr im Projekt.
+- Kopierte Clips lassen sich nur im selben Projekt einfügen.
+
 ### Songablauf
+- In niedrigen Fenstern (unter 1000 Pixel) machen **Angaben zum Stück** und **Songablauf** Platz, solange unten die Pianorolle offen ist.
+  Klapp sie mit dem Pfeil rechts oben im Feld ein, dann sind beide wieder da.
 - Die Reihe **Songablauf** zeigt die Abschnitte der Reihe nach. **+ Abschnitt** legt einen an der Abspielstelle an, oder aus
   dem Loop-Bereich, wenn du einen gezogen hast.
 - Ziehst du einen Abschnitt, wandern alle Noten, Akkorde und Tempowechsel mit. **Mit Inhalt verdoppeln** wiederholt ihn.
@@ -167,8 +272,8 @@ gehört zu einem Projekt.
 - Der **Inspektor** rechts zeigt die gewählte Spur: Name, Farbe, Klang, **Transponieren**, **Anschlag** und
   **Zeitversatz**. Darunter stehen die ausgewählten Blöcke mit Name, Anfang, Länge und Versatz. Bei mehreren Blöcken gilt
   eine Eingabe für alle.
-- Das Feld **Editoren** unten hat Reiter für Pianorolle, Beatcomputer, Liste, Noten, Mischpult und Produzieren.
-  Bisher gibt es davon Pianorolle, Beatcomputer und Produzieren.
+- Das Feld **Editoren** unten hat Reiter, zum Beispiel für Pianorolle, Beatcomputer, Liste, Noten, Launchpad, Mischpult,
+  Automation und Produzieren.
 - In Fenstern unter 900 Pixel Breite, zum Beispiel am Handy, kannst du abspielen und Stumm, Solo und Lautstärke stellen.
   Zeitachse und Inspektor brauchen mehr Platz.
 
@@ -177,16 +282,40 @@ gehört zu einem Projekt.
   Wünsche dazu.
 - **Eng an meinem Song** behält Melodie, Akkorde und Rhythmus möglichst bei. **Nur als Anregung** lässt der KI freie Hand.
   Notengetreu ist beides nicht garantiert.
-- **Mit Gesang** fügt eine Stimme hinzu. Den **Liedtext** schreibst du mit Marken wie [Verse 1] und [Chorus], ohne Text
-  schreibt die KI selbst einen. Mit Gesang weicht die Aufnahme stärker von deinem Song ab.
+- **Mit Gesang** fügt eine Stimme hinzu und zeigt den **Liedtext**. Ohne Text schreibt die KI selbst einen. Mit Gesang weicht die
+  Aufnahme stärker von deinem Song ab.
+- **Liedtext schreiben:** Marken wie [Verse 1] und [Chorus] stehen allein in ihrer Zeile, die Knöpfe darüber fügen sie ein. Was in
+  runden Klammern steht, ist Hintergrundgesang. Rechts neben jeder Zeile steht ihre Silbenzahl. Sie ist geschätzt, bei **Silben** wählst du die Sprache.
+  Wird es eng, gibt dir **Editor groß** rechts oben im Feld mehr Platz.
+- **Gespeichert** wird der Text zum Song, sobald du das Feld verlässt, und vor dem Bestellen. Jede Änderung ist eine neue Version.
+  Unter **Frühere Versionen** siehst du alte an und holst sie zurück. Hat jemand den Text inzwischen woanders geändert, bleibt deiner im
+  Feld stehen, und du entscheidest, welcher gilt.
+- **Text je Abschnitt** verbindet die Abschnitte des Songs mit den Marken. **Vorschlagen** ordnet nach Name und Art zu, danach änderst du
+  einzelne. Das ist ein Schritt für **Rückgängig**.
+- Bei jeder Fassung steht, welche Version des Textes sie singt. Änderst du den **Auftrag im Wortlaut** von Hand, steht sie nur da, wenn dein
+  Liedtext darin unverändert vorkommt. Das Export-Paket enthält den gespeicherten Text samt Version.
 - Als Vorlage dienen alle hörbaren MIDI-Spuren. Was stumm ist, bleibt draußen. Ist ein **Loop** gesetzt, geht nur dieser Teil
   hinaus. Erlaubt sind 3 Sekunden bis 5:07 Minuten.
 - Der Knopf **Produzieren** zeigt vorher den Preis für alle gewählten **Fassungen**. Eine dauert meist unter einer Minute.
   Du kannst weiterarbeiten oder die Seite schließen.
 - Die Fassung liegt danach als oberste Spur im Song und ist allein zu hören. **Anhören** und **Meine Skizze** schalten
-  beim Abspielen um. Deine Noten bleiben, wie sie sind.
+  beim Abspielen um, die Stelle im Song bleibt dabei. Deine Noten bleiben, wie sie sind.
+- **Gleich laut:** Was lauter ist, klingt oft besser. Deshalb gleicht das Studio beim Umschalten die Lautstärke aus und schreibt das
+  über die Fassungen. **Ausschalten** hebt es auf. Es wirkt nur beim Vergleichen in diesem Reiter, nicht auf Song und Export. Es endet,
+  wenn du den Reiter wechselst oder an Solo und Stumm etwas änderst. Bei älteren Aufträgen fehlt eine Angabe dafür, dann steht das dort.
+- **Töne** und **Rhythmus** zeigen von 0 bis 100, wie nah eine Fassung an deiner Vorlage bleibt. Gemessen wird beim ersten **Anhören** oder
+  mit **Messen**, **Abbrechen** hält es an. **Zufall** ist dieselbe Rechnung mit zeitlich verschobener Vorlage: Liegt eine Zahl kaum
+  darüber, sagt sie nichts. Das sind Anhaltspunkte. Ob eine Fassung gut ist, entscheiden deine Ohren.
 - Warst du auf einer anderen Seite, legst du die Fassung mit **In den Song legen** selbst hinein. Der Pfeil lädt sie als
   MP3 herunter. Alle Fassungen stehen auch in der Bibliothek, dort bleiben sie auch nach einem Neustart von HydraHive.
+- **Bearbeiten** ändert eine fertige Fassung ohne Gesang: **Instrument entfernen**, **Instrument dazu**, **Instrument tauschen**, **Nur ein
+  Instrument behalten**, **Abschnitt neu** oder **Verlängern**, je Bestellung eine Sache. Der Auftrag steht darunter und lässt sich ändern,
+  der Preis steht am Knopf. Heraus kommt eine neue Fassung auf einer eigenen Spur, dort steht, woraus sie entstanden ist. Die alte
+  bleibt. Wie genau sich das Modell daran hält, hörst du erst am Ergebnis.
+  In unseren Proben an einem Rocksong klappten Entfernen, Dazu, Tauschen und Verlängern. **Abschnitt neu** änderte nur wenig, und **Nur ein
+  Instrument behalten** lehnte Lyria jedes Mal ab.
+- Bei Fassungen mit Gesang geht das nicht, weil das Modell solche Aufnahmen ablehnt. Bei älteren Fassungen ist nicht vermerkt, ob
+  jemand singt, auch dort steht das statt des Knopfs.
 - Bekannte Stücke lehnt das Modell oft ab. Mit eigenen Melodien klappt es.
 
 ### Pianorolle: Noten schreiben und ändern
@@ -220,6 +349,107 @@ gehört zu einem Projekt.
   versetzt sie. Mit **Akkord sammeln** wählst du erst mehrere Töne und setzt sie dann zusammen.
 - Bei einem Schlagzeug steht jede Taste für ein Instrument, deshalb gibt es dort keine Tonleiter.
 
+### Liste: jedes Ereignis als Zeile
+Der Reiter **Liste** zeigt alle Noten und Regler des gewählten Blocks als Tabelle, nach Zeit geordnet: **Position**
+(Takt.Schlag.Tick), **Art**, **Note / Regler**, **Wert** und **Länge**, bei Noten auch **Wahrscheinlichkeit**, **Wirbel** und
+**Verschiebung**. Er braucht ein Fenster ab 900 Pixel Breite.
+
+- **Ändern:** Doppelklick, F2 oder Enter öffnet ein Feld. Enter übernimmt, Escape verwirft, Tab übernimmt und geht zum nächsten Feld.
+  Töne schreibst du als Name (C4, F#2), als Zahl oder bei Schlagzeug mit dem Namen des Klangs, Längen als Takte.Schläge.Ticks
+  oder nur als Ticks. Zu große Werte werden auf das Erlaubte begrenzt, Unverständliches bekommt einen roten Rand.
+- **Mehrere auf einmal:** Mit Strg oder Umschalt wählst du mehrere Zeilen, Strg+A wählt alle sichtbaren. Eine Eingabe gilt für alle
+  gewählten Zeilen derselben Art. Eine neue **Position** verschiebt alle gewählten um denselben Weg. Entf löscht sie.
+- **Tasten:** Pfeile, Bild auf und ab, Pos1 und Ende wandern. Mit Strg und Pfeil hoch oder runter wanderst du, ohne die Auswahl zu ändern, Strg und
+  Leertaste nimmt die Zeile dazu oder heraus.
+- **Filter:** nach Art, einzelnem Regler, Tonhöhe und Wert. Mit einer Grenze für den Ton stehen nur noch Noten da. **Nur Auswahl** zeigt, was beim
+  Drücken gewählt war. Daneben steht, wie viele Ereignisse zu sehen sind. Geändert und gelöscht wird nur, was zu sehen ist.
+- **Ereignis hinzufügen** legt am Abspielstrich ein neues an. Welche Art, wählst du daneben.
+- Gewählte Noten sind auch in der Pianorolle gewählt und umgekehrt.
+- Beim Abspielen ist die laufende Zeile grün markiert. **Mitlaufen** hält sie im Bild.
+
+### Logical: Regeln „wenn … dann …“
+Der Knopf **Logical** im Reiter **Liste** öffnet ein Fenster, in dem eine Regel viele Ereignisse auf einmal ändert. Links baust du die
+Regel, rechts siehst du sofort, was sie täte. Am Song ändert sich erst etwas, wenn du **Anwenden** drückst.
+
+- **Regel:** Oben wählst du eine von 13 mitgelieferten, eine eigene oder **Neue Regel**. Auch mitgelieferte lassen sich vor dem Anwenden ändern.
+- **Wenn:** Jede Bedingung kann zutreffen (**ist**) oder nicht zutreffen (**ist nicht**). Mehrere Bedingungen stehen in einer Gruppe und gelten
+  zusammen (UND) oder wahlweise (ODER). Mehrere Gruppen verknüpfst du genauso.
+- **Dann:** Die Handlungen laufen von oben nach unten. Nach **Verdoppeln** gelten die folgenden nur noch den Kopien.
+- **Zufällig** würfelt mit einer **Startzahl**: Dieselbe Zahl ergibt immer dasselbe, eine andere etwas Neues.
+- **Gilt für:** die Auswahl, diesen Block oder alle Blöcke der Spur. Benutzen andere Blöcke dieselben Noten, steht das gelb dabei.
+- **Vorschau:** Dort stehen die Zahl der Treffer und die ersten Änderungen als „vorher → nachher“. Treffer sind in der Liste und in der Pianorolle
+  gelb markiert. Das Fenster bleibt offen, wenn du zwischen beiden wechselst.
+- **Anwenden** ist ein Schritt für **Rückgängig** und heißt wie die Regel. Danach sind die Treffer ausgewählt.
+- **Eigene Regeln** gehören zum Projekt, alle Mitglieder sehen sie. **Neu speichern** legt eine an, **Überschreiben** ersetzt ihren Inhalt,
+  **Umbenennen** ändert nur den Namen. Vor dem Löschen kommt eine Rückfrage. Hat jemand die Regeln inzwischen geändert, wird nichts
+  überschrieben: Du bekommst eine Meldung und den neuen Stand.
+
+**Beispiel: leise Noten lauter machen, aber nicht auf Schlag 1**
+1. Klick einen Block an, öffne den Reiter **Liste** und drück **Logical**. Wähl **Neue Regel**. Die Bedingung **ist**, **Art**, **Note** steht schon da.
+2. Drück **Bedingung**. In der neuen Zeile steht **Wert im Bereich**, **Wert / Anschlag**, bis 64. Schreib bei **bis** eine 70.
+3. Drück noch einmal **Bedingung**, wähl **Auf Schlag** mit Schlag 1 und stell vorn **ist nicht** ein.
+4. Stell unter **Dann** die Handlung auf **Dazuzählen** und schreib in das Zahlenfeld 20.
+5. Prüf rechts die Vorschau und drück **Anwenden**. Gefällt es dir nicht, nimmt Strg+Z alles in einem Schritt zurück.
+6. Schreib bei **Name** zum Beispiel „Leises anheben“ und drück **Neu speichern**. Ab jetzt steht die Regel oben unter **Eigene Regeln**.
+
+### Noten: der Song als Notenblatt
+Der Reiter **Noten** zeigt deine MIDI-Spuren in Notenschrift, mit Akkorden, Abschnitten und Tempo. Schlagzeug steht in Schlagzeug-Notation:
+Becken und Hi-Hat mit dem Hals nach oben, Trommeln nach unten.
+Die Einstellungen oben ändern nur das Blatt, nicht den Song. Dein Browser merkt sie sich.
+
+- **Zeigen:** eine einzelne Spur oder die **ganze Partitur** mit allen MIDI-Spuren untereinander. Wählst du links eine andere Spur, zeigt das Blatt diese.
+- **Glätten:** rundet Anfang und Länge der Noten auf ein Raster, zum Beispiel 1/16. Eingespielte Noten liegen selten genau auf dem Schlag, ohne
+  Glätten stehen dann viele kurze Pausen und Bögen da. Es rundet nur das Blatt, gespielt wird wie vorher.
+- **Tonart:** bestimmt die Vorzeichen. Hat der Song eine Tonart, gilt sie. Sonst rät das Studio sie aus den Noten, und du kannst eine andere wählen.
+- **Größe:** von 50 bis 150 %. Mit **Editor groß** bekommt das Blatt auch den Platz der Zeitachse.
+
+**Mitlaufen:** Ein blauer Strich zeigt, wo der Song gerade ist, und das Blatt blättert Zeile für Zeile mit. Rollst du selbst, hält das Mitlaufen an.
+Mit **Weiter mitlaufen** unten links oder beim nächsten Abspielen geht es weiter. Sind die Noten zu Ende und läuft nur noch Audio, verschwindet der Strich.
+Passen bei einer großen Partitur nicht alle Spuren ins Feld, hilft **Editor groß** oder eine kleinere **Größe**.
+
+**Springen:** Ein Klick aufs Blatt springt an diese Stelle, auch während der Song läuft. Ist das Blatt angewählt, gehen Pfeil links und rechts taktweise,
+Pos1 und Ende an Anfang und Ende. Die Leertaste spielt ab und hält an.
+
+Auf dem Blatt steht, was auch erklingt: Stumme Blöcke und Schläge, die durch die Wahrscheinlichkeit ausfallen, fehlen. Swing ist mitgeschrieben,
+**Glätten** auf 1/16 oder gröber macht das Blatt meist wieder gerade. Stummgeschaltete Spuren stehen trotzdem da.
+
+**Noten ändern:** Ein Klick auf einen Notenkopf wählt die Note, sie wird orange. Mit Umschalt oder Strg nimmst du weitere dazu oder wieder heraus,
+solange sie im selben Block oder seinen Kopien stehen. Ein Klick daneben oder Esc hebt die Auswahl auf. Mit ausgewählten Noten gilt:
+
+- **Pfeil hoch und runter:** eine Stufe in der Tonart des Blatts, mit Umschalt eine Oktave, mit Alt ein Halbton. Beim Schlagzeug sind es immer Halbtöne.
+- **Alt mit Pfeil links und rechts:** ein Schritt im Raster von **Glätten**, bei **Aus** ein Sechzehntel. Was ungenau gespielt war, bleibt es.
+- Steht am Ziel schon derselbe Ton, springt die Note darüber hinweg.
+- **Umschalt mit Pfeil links und rechts:** kürzer oder länger, ebenfalls im Raster.
+- **Entf** oder **Rücktaste:** löscht die Noten. Blöcke löschst du hier nie.
+
+Gemeint sind immer nur Noten, die auf dem Blatt stehen. Hast du in der Pianorolle auch welche ausgewählt, die gerade nicht erklingen, bleiben sie, wie sie sind.
+Rät das Studio die Tonart, kann sie sich beim Ändern von Noten verschieben. Wähl oben eine **Tonart**, dann bleiben die Stufen gleich.
+
+**Ziehen:** Zieh einen Notenkopf nach oben oder unten in Stufen der Tonart, mit Alt in Halbtönen, oder zur Seite im Raster. Ist er ausgewählt, kommen alle
+ausgewählten Noten mit. Umschalt hält die Richtung fest, in die du zuerst ziehst, Esc oder Loslassen neben dem Blatt bricht ab. Beim Schlagzeug geht es von Linie zu Linie. Mit dem Finger
+hältst du den Kopf kurz fest, bis er greift. Noten bleiben dabei in dem Teil des Blocks, den du siehst. Steht am Ziel schon derselbe Ton, bleibt alles, wie es war.
+
+**Schreiben:** Mit dem **Stift** (Taste B) setzt ein Klick eine Note, blau siehst du vorher, welche. Den Notenwert wählst du daneben, von 1 bis 1/32, auf Wunsch
+**Punktiert** oder als **Triole**. Mit Alt wird die Note einen Halbton höher. Steht dort kein Block, legt der Stift einen über den Takt an. Ohne Maus setzt
+Enter eine Note am Abspielstrich, danach verschiebst du sie mit den Pfeilen. Auf einem leeren Blatt beginnst du mit **Noten schreiben**.
+
+**Länge:** Sind mit dem Werkzeug **Auswählen** Noten ausgewählt, gibt ihnen ein Klick auf einen Notenwert diese Länge. Beim Schlagzeug zeigt das Blatt keine Längen, in der Pianorolle
+siehst du sie.
+
+Es sind dieselben Noten und dieselbe Auswahl wie in der Pianorolle. Wiederholt sich ein Block oder gibt es Geister-Kopien, ändern sich alle Stellen mit,
+das Blatt sagt dir, wie viele es sind.
+
+**Sichern und drucken:** Der Knopf **Sichern oder drucken** ganz rechts öffnet ein Menü. Beides nimmt genau das, was das Blatt zeigt: die Spur oder die
+ganze Partitur, mit **Glätten** und **Tonart** von oben. Der Song ändert sich dabei nicht.
+
+- **MusicXML sichern:** eine Datei für andere Notenprogramme, sie heißt wie der Song. Die Töne stehen so da, wie sie klingen. Die zwölf tiefsten
+  MIDI-Töne kennt das Format nicht, sie stehen in der Datei höher.
+- **Drucken oder PDF:** Wähl das **Papier** (A4 hoch, A4 quer oder Letter) und drück **Drucken**. Das Studio bereitet die Seiten vor, dann öffnet sich
+  der Druckdialog deines Browsers. Für ein PDF wählst du dort „Als PDF speichern“. Die **Größe** oben gilt nur für das Fenster, nicht fürs Papier.
+  Bei großen Partituren siehst du, wie weit es ist, und kannst abbrechen.
+
+Änderst du Noten in der Pianorolle, zieht das Blatt nach. Lange Songs erscheinen Stück für Stück, unten rechts steht, wie weit es ist.
+
 ### Beatcomputer: Schlagzeug Schritt für Schritt
 - Jede Zeile ist ein Klang, jedes Feld ein Schritt. Ein Klick setzt oder leert ein Feld, Ziehen malt mehrere. Läuft der
   Song, hörst du die Änderung sofort.
@@ -248,6 +478,81 @@ gehört zu einem Projekt.
   Blöcken. Der Song ändert sich dabei nicht, und nach **Stopp** spielt er wieder wie vorher. In sehr kurzen Loops unter
   einer halben Sekunde klappt das Umschalten nicht zuverlässig.
 
+### Launchpad: Clips starten, spielen und mischen
+Der Reiter **Launchpad** zeigt ein Gerät mit 64 Pads, aufgebaut wie ein Novation Launchpad. Du brauchst dafür keine Hardware.
+Jede Spalte ist eine Spur, jede Zeile einer ihrer Plätze A bis H.
+- **Aus dem Song füllen** macht aus jedem Abschnitt eine Zeile, höchstens acht. Ohne Abschnitte sind es je acht Takte.
+  Belegte Pads und die Blöcke im Song bleiben, wie sie sind.
+- **Session:** Ein Pad startet sein Pattern, im Lauf am nächsten Taktende. Es blinkt grün, solange es wartet, und pulsiert,
+  wenn es spielt. Ein leeres Pad stoppt die Spur. **❯** rechts startet die ganze Zeile, **Alle Stopp** beendet alle Pads.
+  Ein Rechtsklick öffnet das Pattern im Editor.
+- **Mixer:** Noch ein Klick auf **Session** schaltet um. Rechts wählst du, was die Pads tun: Lautstärke, Panorama, Hall (**Send A**), Echo
+  (**Send B**), Stopp, Stumm, Solo oder Scharfschalten. Alles außer Stopp und Scharfschalten gehört zum Song und wird gespeichert.
+- **Note:** Die Pads spielen die links gewählte Spur, oben im Pad lauter als unten. Schlagzeug-Spuren zeigen ihre Klänge, die
+  anderen eine Tonleiter oder alle Töne. Die Pfeile verschieben das Feld. Der Kreis oben nimmt auf, was du spielst.
+- **Nur Pads:** Eingeschaltet klingt nur, was du startest. Ausgeschaltet läuft der Song auf den übrigen Spuren mit.
+- **Audio-Loops:** **+ Loop-Spur** links legt eine Spur für Audiodateien an. Klicke auf eins ihrer leeren Pads und wähle rechts
+  eine Datei aus der Bibliothek, oder lade eine hoch. Sie läuft dann als Schleife im Takt. **Takte** sagt, wie viele Takte ein
+  Durchlauf füllt, das Studio schlägt etwas Passendes vor. Weicht die Länge bis zu einem Viertel ab, spielt der Loop etwas
+  schneller oder langsamer und klingt dadurch höher oder tiefer. Weicht sie mehr ab, wird er abgeschnitten oder es folgt
+  Stille. Ein Rechtsklick öffnet einen belegten Loop zum Ändern. Der Mitschnitt nimmt Loops noch nicht auf.
+- **In leeres Pad aufnehmen** schaltet die gewählte Spur scharf, im Mixer geht das auch mit **Record Arm**. Ihre leeren Pads
+  leuchten dann rot. Drückst du eins, beginnt die Aufnahme am nächsten Taktende, und die Pads zeigen Töne zum Spielen. Der
+  rote Punkt oben beendet sie am Taktende, danach läuft das neue Pattern gleich im Takt weiter.
+- **Auftritt mitschneiden** oder der Kreis oben in Session und Mixer merkt sich, welche Pads wann laufen. Beim Beenden oder
+  Stoppen liegt alles als Blöcke im Song. War **Nur Pads** an, sind dort auch Noten-Spuren ohne Pad leer. Audiospuren und
+  eingefrorene Spuren bleiben im Song, wie sie sind, ebenso Takte, in denen du währenddessen etwas eingespielt oder geändert
+  hast. Strg+Z nimmt den Mitschnitt zurück.
+- **Lichteffekte** rechts lässt beim Spielen in Session und Note Licht über die Pads laufen: **Welle**, **Kreuz**, **Regen** oder
+  **Funken**. Startet eine ganze Zeile, leuchtet das Feld einmal grün auf. **Aus** schaltet alles ab, dein Browser merkt sich die
+  Wahl. Jedes Pad leuchtet höchstens einmal je Sekunde auf. Ist in deinem System Bewegung reduziert, bleiben die Effekte aus.
+- Mehr als acht Spuren schiebst du mit den Pfeilen durch. Ohne Mitschnitt und Mixer ändert das Launchpad den Song nicht.
+
+### Mischpult
+Der Reiter **Mischpult** zeigt je Spur einen Kanalzug, dahinter die Gruppen und rechts fest die **Summe**.
+- **Fader:** Ziehen, Mausrad oder Pfeiltasten ändern die Lautstärke, mit Umschalt ziehst du feiner. Ein Doppelklick oder die
+  Taste 0 stellt 0 dB ein. Der Regler darüber ist das Panorama, **M** und **S** schalten stumm und solo.
+- **Gruppen** haben eigene Regler für Lautstärke und Panorama. Sie wirken auf alle ihre Spuren zusammen, deren eigene
+  Einstellungen bleiben dabei stehen.
+- **Pegel:** Der weiße Strich hält die Spitze kurz fest, die Zahl oben zeigt den höchsten Wert. Wird sie rot, war es dort zu
+  laut (über 0 dB). Sie bleibt rot, bis du sie anklickst.
+- **Effekte:** **FX** am Kanalzug öffnet Filter, EQ, Kompressor, Verzerrung und Chorus, für Spuren und Gruppen. Schalte sie einzeln
+  ein, wähle eine **Voreinstellung** oder drehe selbst: Ein ausgeschalteter Effekt geht dabei an. Der Pfeil im Kreis setzt ihn zurück
+  und schaltet ihn aus. **Fertige Ketten** stellen alles auf einmal ein, zum Beispiel für Gesang oder Schlagzeug, und ersetzen
+  die bisherigen Effekte dieses Kanalzugs samt seinen Anteilen für Hall und Echo.
+- **Hall und Echo** gibt es einmal für den ganzen Song. Im Effektfeld stellst du unter **Anteile für Hall und Echo** ein, wie viel
+  hineingeht. Neben der Summe (auf schmalen Fenstern am Ende der Züge) regelst du, wie laut beide zurückkommen. Der Knopf
+  darüber öffnet Länge, Abstand und weitere Werte. Das Echo läuft im Takt und folgt dem Tempo.
+- Die Anteile einer Spur folgen dem Fader ihrer Gruppe, aber nicht den Effekten der Gruppe.
+- **Seitenkette:** Eine Spur oder Gruppe wird kurz leiser, sobald eine andere Spur spielt, zum Beispiel der Bass bei jeder
+  Bassdrum. Sie steht unten im Effektfeld. Wähle den **Auslöser** und bei MIDI-Spuren unter **Löst aus**, ob jede Note zählt oder
+  nur ein Klang. **Stärke** sagt, wie viel leiser es wird, **Loslassen**, wie schnell der Ton zurückkommt. Fertige Ketten
+  lassen die Seitenkette, wie sie ist.
+- **Limiter:** **LIM** an der Summe öffnet ihn. Lauter als die **Obergrenze** wird die Ausgabe damit nicht. Der Balken zeigt, wie viel
+  er gerade wegnimmt. Der Taktklick läuft daran vorbei.
+- **Lautheit** steht neben der Summe, auf schmalen Fenstern am Ende der Züge. **Jetzt** gilt für die letzten 3 Sekunden, **Gesamt**
+  seit dem Start der Wiedergabe. Darunter steht, wie weit du vom **Zielwert** weg bist, zum Beispiel -14 für Streaming. Der
+  Zielwert ändert nichts am Klang. Gemessen wird nur, solange das Mischpult offen ist: Lass es für den ganzen Song offen.
+- **Mix-Stände** rechts oben sichert alles, was du am Mischpult eingestellt hast, auch Effekte und Kurven. **Laden** stellt einen
+  Stand ein, die Diskette überschreibt ihn mit dem jetzigen Mix. Unter **Vergleichen** legst du zwei Mischungen auf **A** und **B** und
+  schaltest beim Abspielen um, auch mit den Tasten A und B. Dabei ändert sich nur, was du hörst. Drehst du an einem Regler oder
+  schließt das Feld, hörst du wieder deinen jetzigen Mix. **Diesen Stand übernehmen** behält den gehörten.
+- Viele Spuren schiebst du seitlich durch. Ist das Feld zu niedrig, gibt dir **Editor groß** rechts oben mehr Platz.
+- Beim Produzieren zählen Regler und Kurven von Spuren und Gruppen mit. Regler, Kurve und Limiter der Summe zählen nicht.
+
+### Automation: Regler im Lauf des Songs bewegen
+Im Reiter **Automation** zeichnest du Kurven, denen Regler beim Abspielen folgen: Lautstärke, Panorama, Anteile für Hall und Echo
+und alle Zahlenwerte der Effekte, je Spur und Gruppe. An der Summe geht die Lautstärke. Der Reiter braucht ein Fenster ab 900 Pixel Breite.
+- **Wählen:** Oben rechts wählst du Kanalzug und Regler. Ein Punkt vor dem Namen heißt: Hier gibt es schon eine Kurve.
+- **Punkte:** Ein Klick setzt einen Punkt, Ziehen verschiebt ihn. Umschalt zieht feiner und ohne Einrasten, Alt nur ohne Einrasten. Mit dem
+  **Stift** zeichnest du frei, mit dem **Rahmen** wählst du mehrere. Links stehen Stelle und Wert zum Eintippen.
+- **Halten:** Ein Doppelklick auf einen Punkt oder die Taste H lässt den Wert bis zum nächsten Punkt stehen. Solche Punkte sind eckig.
+- **Kurve an** schaltet die Kurve aus und wieder ein. Ausgeschaltet gilt der Regler. Ist ein Effekt aus, ruht seine Kurve.
+- Solange der Song läuft, führt die Kurve. Was du am Regler drehst, gilt nach dem Stopp. Ein kleines **A** an einem Regler heißt, dass
+  er einer Kurve folgt. Ein Klick darauf öffnet sie.
+- Reicht eine Kurve über den letzten Block hinaus, spielt der Song bis zu ihrem Ende. So blendest du auch den Hall aus.
+- Verschiebst, verdoppelst oder löschst du Abschnitte, wandern die Kurven mit.
+
 ### Eigene Samples
 - Wähle im Beatcomputer eine Zeile und klicke auf **Sample**. Dort nimmst du eine Datei aus der Bibliothek oder lädst mit
   **Hochladen** eine neue. Sie ersetzt auf dieser Zeile den Klang der Spur, in allen Patterns.
@@ -256,7 +561,8 @@ gehört zu einem Projekt.
 - Ein Sample klingt immer ganz aus, egal wie lang die Note ist. Transponieren verschiebt es nicht.
 - **Entfernen** bringt den Klang der Spur zurück, die Datei bleibt in der Bibliothek. Löschst du sie dort, spielt ebenfalls
   wieder der Klang der Spur, und das Studio sagt es dir.
-- Grenzen: 50 MB und 5:30 Minuten je Datei. Zusammen dürfen Samples und Audiospuren eines Songs 256 MB Arbeitsspeicher belegen.
+- Grenzen: 50 MB und 5:30 Minuten je Datei. Zusammen dürfen Samples und Audiospuren eines Songs je nach Gerät
+  256 MB bis 1 GB Arbeitsspeicher belegen.
 - In eine MIDI-Datei passen keine Samples. Beim Einfügen in ein anderes Projekt kommen sie nicht mit.
 
 ### Pads zum Anspielen
@@ -292,7 +598,7 @@ gehört zu einem Projekt.
 | + / − / 0 in der Zeitachse | vergrößern, verkleinern, alles zeigen |
 | Pfeiltasten in der Klang-Auswahl | zum nächsten oder vorigen Klang |
 | V in der Klang-Auswahl | den Klang mit dem Fokus vorhören |
-| 0 oder Entf auf einem Regler der Spur | zurück auf 0 dB oder Mitte |
+| 0 oder Entf auf einem Regler oder Fader | zurück auf 0 dB oder Mitte |
 
 In der Pianorolle gelten diese Tasten für die Noten:
 
@@ -339,12 +645,60 @@ Solange die **Pads** offen sind und du dort oder im Raster arbeitest:
 | 1 bis 4, Q bis R, A bis F, Y bis V | die vier Reihen der Pads von oben nach unten, mit Umschalt laut |
 | Esc im Fenster | Pads schließen |
 
+Solange der Reiter **Launchpad** offen ist und die Klaviatur zu:
+
+| Taste | Wirkung |
+|---|---|
+| 1 bis 8, Q bis I, A bis K, Y bis Komma | Session: die oberen vier Zeilen, mit Umschalt die unteren vier |
+| dieselben Tasten | Note: die unteren vier Zeilen, mit Umschalt laut |
+| Pfeile auf einem Pad, dann Eingabe | Pad wählen und drücken |
+
 Die Tasten wirken nicht, solange du in ein Feld schreibst oder ein Dialog offen ist. Liegt der Fokus auf einem
 Knopf, drückt die Leertaste diesen Knopf. Ins Taktlineal kommst du mit der Tabulator-Taste.
 
+### Agenten: deine Songs im Chat besprechen
+Ein Agent im Chat eines Projekts kann die Songs **dieses Projekts** lesen, wenn er die Werkzeuge `tonstudio_songs`, `tonstudio_song` und
+`tonstudio_notes` hat. Kein Agent bekommt sie von selbst.
+Dann kannst du ihn zum Beispiel fragen, welche Akkorde in der Strophe stehen oder was der Bass in Takt 5 bis 8 spielt.
+
+- **Das sieht er:** Titel, Tempo, Takt, Tonart, Spuren mit Klang und Lautstärke, Abschnitte, Akkorde, Blöcke, Patterns, die Noten einer Spur,
+  Texte aus der MIDI-Datei und den Liedtext.
+- **Das sieht er nicht:** Songs anderer Projekte, Songs im Papierkorb, ältere Versionen, Effekte und Automation. Hören kann er nichts.
+- **Den Song ändern kann er nicht.** Er kann nur Vorschläge ablegen, siehe unten. Er braucht dieselben Rechte wie du: die Freigabe für das Tonstudio und Zugang zum Projekt.
+- Titel, Namen und Texte aus Dateien bekommt der Agent als fremde Daten gekennzeichnet, mit dem Hinweis, Anweisungen darin nicht zu befolgen.
+- Wahrscheinlichkeit, Wirbel und Swing stehen bei den Noten dabei, sind aber nicht ausgerechnet.
+
+### Vorschläge von Agenten
+Hat ein Agent auch das Werkzeug `tonstudio_propose_notes`, kann er einen **Beat**, einen **Bass**, eine **Melodie** oder eine **Begleitung** vorschlagen,
+zum Beispiel auf „Mach mir eine Basslinie zu dem Beat“. Dein Song bleibt dabei, wie er ist. Du entscheidest:
+
+- **Finden:** Die Glühbirne in der Kopfzeile zeigt, wie viele Vorschläge offen sind. Im Song stehen sie blass und gestrichelt auf ihrer Spur, bringt einer eine
+  neue Spur mit, darunter in einer eigenen Zeile. Ein Klick darauf öffnet das Fenster. Liegt ein Block darüber, trifft der Klick den Block, und mit dem Stift malst du wie sonst einen neuen.
+- **Anhören:** spielt den Vorschlag im Song mit, ab seiner Stelle. Mit **Allein anhören** schweigt der Rest. Gespeichert wird dabei nichts.
+- **Übernehmen:** setzt ihn als neuen Block in den Song. Vorhandene Blöcke bleiben stehen. **Rückgängig** nimmt ihn wieder heraus, dann ist er wieder offen.
+- **Verwerfen:** legt ihn unter „Erledigt“ ab. **Zurückholen** macht ihn wieder offen.
+
+**Songablauf:** Mit dem Werkzeug `tonstudio_propose_arrangement` kann ein Agent die Abschnitte deines Songs umstellen, wiederholen oder weglassen, zum
+Beispiel auf „Mach den Refrain am Ende doppelt“. Der Song braucht dafür Abschnitte.
+
+- Der neue Ablauf steht blass unter **Songablauf** und im Fenster als Reihe von Abschnitten, dazu die neue Länge und was wegfällt.
+- **Anhören** beginnt einen Takt vor der ersten Änderung. Ein Klick auf einen Abschnitt in der Reihe spielt ab dort. Der Abspielstrich springt dabei in deinem
+  Song zu der Stelle, die gerade klingt. Ein Loop ruht so lange, **Allein anhören** gilt hier nicht.
+- **Übernehmen** stellt alle Spuren, Akkorde, Tempo- und Taktwechsel mit um, als ein Schritt. Lücken zwischen Abschnitten gehen mit dem Abschnitt davor mit.
+- Hast du seitdem Abschnitte umbenannt, verschoben, gelöscht oder neu angelegt, passt der Vorschlag nicht mehr. Bitte den Agenten dann um einen neuen.
+
+Neue Vorschläge erscheinen von selbst nach höchstens anderthalb Minuten, sofort mit **Neu laden**. Je Song sind höchstens 20 offen, von den erledigten bleiben die letzten 50.
+Noten lassen sich nicht auf eine eingefrorene Spur übernehmen, taue sie vorher auf. Ein neuer Ablauf nimmt eingefrorene Spuren mit, beim Anhören
+spielt sie solange der Synthesizer. Während einer Aufnahme und solange Pads live spielen, geht das Anhören nicht.
+Auf kleinen Bildschirmen ohne Zeitachse stehen die Vorschläge nur im Fenster.
+
 ### Was noch nicht geht
-Effekte und das Sichern als Audiodatei gibt es noch nicht. Aufgenommen werden nur Noten, kein Mikrofon. Audiospuren
-entstehen nur beim Produzieren, ihre Clips lassen sich noch nicht schneiden oder verschieben.
+Agenten können noch keinen Liedtext oder Mix vorschlagen und nichts produzieren.
+MusicXML aus und für MuseScore haben wir noch nicht ausprobiert: Gesicherte Dateien sind gegen das amtliche Schema von MusicXML 4.0 geprüft, geöffnet
+haben wir bisher nur eigene. Taktweise aufgebaute Dateien (score-timewise) gehen nicht. Der Liedtext steht nicht unter den Noten.
+Triolen erkennt das Blatt nur innerhalb eines Viertels.
+Auf dem Launchpad fehlen mehr als acht Zeilen und frei belegbare Pads. Loops kommen nicht in den Mitschnitt.
+Vom Mikrofon lässt sich nicht direkt in ein Pad aufnehmen, und frühere Durchläufe im Loop lassen sich noch nicht auf der Spur durchschalten.
 
 ## Die Bibliothek
 
@@ -425,7 +779,7 @@ Die Ansicht hat drei Spalten: links **Projekt** und **Songs**, in der Mitte die 
   als Nachfolger: Es „löst Atelier, Video-Editor und Tonstudio ab“. Clips aus dem Tonstudio erscheinen dort automatisch
   in der Bibliothek und lassen sich in Filme einbauen.
 
-*Stand: Tonstudio 0.10.0, 24.12.2026*
+*Stand: Tonstudio 0.35.0, 25.12.2026*
 
 ---
 *Quelle: In-App-Hilfe von HydraHive (Modul-Repo `tonstudio/frontend/help/de/tonstudio.md`). Korrekturen bitte dort.*
