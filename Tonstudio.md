@@ -10,16 +10,71 @@ gehört zu einem Projekt.
 
 1. Ein Admin installiert das Modul unter **Module** mit **Installieren**.
 2. Öffne das **Tonstudio** in der Navigation (Gruppe **Arbeiten**, auf der Startseite im Bereich **Medienstudio**).
-3. Oben links schaltest du zwischen **Studio** und **Bibliothek** um. Die Seite merkt sich, wo du zuletzt warst.
-4. Wähle unter **Projekt** dein Projekt. Hast du noch keins, lege zuerst unter **Projekte** eines an.
-5. **Musik anhören:** Klicke im **Studio** auf **Datei öffnen**, wähle eine Datei und dann **Abspielen**.
-   Umbauen kannst du gleich danach: Zieh auf der Zeitachse einen Block an eine andere Stelle.
-6. **Musik erzeugen:** Schreib in der **Bibliothek** rechts unter **Clip erzeugen** einen Stil oder eine Beschreibung
-   und klicke auf **Erzeugen**. Ist der Clip fertig, steht dort „Fertig: …“ und er erscheint in der Mitte.
-   Dafür braucht HydraHive einen OpenRouter-Schlüssel. Ohne ihn meldet das Tonstudio „Kein OpenRouter-Schlüssel
-   eingerichtet (Einstellungen → KI-Modelle).“ Das Studio läuft auch ohne Schlüssel.
+3. Das Tonstudio fragt dich, was du machen möchtest:
+   - **Einen Song bauen:** In vier Schritten zum fertigen Song, ohne Vorkenntnisse.
+   - **Einfach losspielen:** Felder anklicken und hören, was passiert.
+   - **Weitermachen:** einen vorhandenen Song öffnen. Das steht dort, sobald es einen gibt.
+4. Hast du mehrere Projekte, wählst du darunter eins aus. Hast du noch keins, lege zuerst unter **Projekte** eines an.
 
-## Das Studio
+Mit **Startseite** oben links kommst du von überall wieder zu dieser Frage. Gespeichert wird von selbst.
+
+## Einen Song bauen
+Unten links ist immer **Song anhören** und **Stopp**, die Leertaste macht dasselbe. Wer mit der
+Tabulator-Taste auf einem Knopf steht, drückt mit der Leertaste diesen Knopf. Unten rechts geht es **weiter**.
+
+1. **Stil:** Klicke auf Rock, Achtziger, Ballade, Tanzmusik, Hip-Hop oder Akustisch. Du hörst sofort den Refrain. Ein anderer Stil ersetzt den Song.
+   Hast du schon etwas geändert, fragt das Tonstudio vorher.
+2. **Instrumente:** Der Song läuft von links nach rechts durch seine Teile. Klicke auf ein Feld, um ein Instrument in diesem Teil ein- oder
+   auszuschalten. Ein Klick auf den Namen eines Teils spielt ab dort.
+3. **Lautstärke:** ein Regler je Instrument. **Nur das hören** lässt die anderen kurz schweigen. Es endet, sobald du weitergehst.
+4. **Fertig:** Gib dem Song einen Namen. **MP3 machen** ergibt eine Datei von dem, was du hörst. Oder die KI spielt ihn mit echt klingenden
+   Instrumenten ein. Das kostet Geld, der Preis steht am Knopf, und dein Song geht dafür an Google (Lyria). Die Aufnahme erscheint darunter.
+
+Der Pfeil oben rechts nimmt Änderungen zurück. **Mehr** führt ins **Profi-Studio**, dort gibt es Noten, Aufnehmen, Effekte und alles Weitere.
+
+## Einfach losspielen
+Je Instrument gibt es drei Stücke. Der erste Klick auf ein Feld startet es am nächsten Taktende, der zweite stoppt es. Je Instrument spielt immer nur eins.
+
+- **Alle** startet eine ganze Reihe. **Stopp** unten links oder die Leertaste beendet alles sofort.
+- **+ MP3** nimmt eine eigene Datei. Sie läuft als Schleife im Takt und kann dafür etwas schneller oder langsamer klingen.
+- Die Stücke passen immer zusammen, egal wann du klickst. Eigene Dateien natürlich nur, wenn sie es selbst tun.
+- **Mehr: alle 64 Felder** öffnet das ganze Launchpad im Profi-Studio.
+
+## Rundgang durch das Profi-Studio
+
+Du brauchst dafür weder Noten noch ein Keyboard, nur ein Fenster ab 900 Pixel Breite. Geht etwas schief, hilft **Rückgängig** oben links.
+
+1. **Anfangen (1 Minute).** Klicke im **Studio** auf **Neuer Song** und dann auf **Rock-Trio**. Drücke **Abspielen** oder die Leertaste.
+   Du hörst einen ganzen Song mit Intro, Strophe, Refrain und Schluss.
+2. **Den Beat ändern (2 Minuten).** Klicke in der Zeile **Drums** auf den Block der Strophe und unten auf den Reiter **Beatcomputer**.
+   Jedes Feld ist ein Schlag: Ein Klick setzt oder löscht ihn. Keine Lust auf Kleinarbeit? Hinter **Beats** stehen fertige zur Wahl.
+3. **Die Melodie ändern (2 Minuten).** Roll in der Spurliste nach unten, bis du die Zeile **Lead** siehst: Das untere Feld verdeckt sie auf
+   kleineren Bildschirmen. Doppelklicke dort auf den Block der Strophe. Unten öffnet sich die **Pianorolle**.
+   Zieh eine Note nach oben oder unten. Ein Doppelklick auf eine freie Stelle setzt eine neue.
+4. **Einen anderen Klang wählen (1 Minute).** Klicke in der Zeile **Lead** auf den Namen des Klangs. Mit dem Lautsprecher hörst du
+   einen Klang vorher an.
+5. **Mischen (1 Minute).** Öffne unten den Reiter **Mischpult** und zieh die Fader, während der Song läuft.
+6. **Den Song länger machen (1 Minute).** Klicke oben im **Songablauf** auf den **Refrain** und wähle **Mit Inhalt verdoppeln**. Siehst du den
+   Songablauf nicht, ist unten noch die Pianorolle offen: Auf niedrigen Bildschirmen braucht sie seinen Platz.
+7. **Fertig machen (2 Minuten).** **Exportieren** oben rechts macht daraus eine Tondatei. Oder du öffnest unten den Reiter
+   **Produzieren** und lässt eine KI daraus eine Aufnahme machen. Das kostet Geld, der Preis steht vorher am Knopf.
+
+Gespeichert wird von selbst. Als Nächstes lohnt sich der **Beispielsong**: Er zeigt Übergänge, einen Höhepunkt und ein Ausblenden am Ende.
+
+## Das Profi-Studio
+Von der Startseite führt **Zum Profi-Studio** hierher. Oben schaltest du zwischen **Studio** und **Bibliothek** um.
+
+### Neuer Song und Vorlagen
+- **Neuer Song** oben rechts legt einen Song an und öffnet ihn. Der bisherige bleibt gespeichert. Ist noch kein Song offen, steht dieselbe
+  Auswahl gleich in der Mitte.
+- Sechs **Vorlagen** gibt es: Rock-Trio, Synthwave, Pop-Ballade, House, Hip-Hop und Akustik / Folk. Jede hat 24 Takte mit Intro, Strophe,
+  Refrain und Schluss, dazu Schlagzeug, Bass, Akkorde und Melodie. Alles darin kannst du ändern oder löschen.
+- Der **Beispielsong** dauert gut eine Minute und ist weiter ausgearbeitet.
+- **Leerer Song** hat keine Spuren. Die legst du mit **+ MIDI**, **+ Audio** und **+ Schlagzeug** an.
+- Ein **Titel** ist freiwillig. Ohne ihn heißt der Song wie seine Vorlage, ein leerer „Neuer Song“. Umbenennen geht jederzeit.
+- **Ausblenden am Ende:** Synthwave, Hip-Hop und der Beispielsong werden zum Schluss über eine Kurve an der **Summe** leiser, und dahinter
+  bleibt es leise. Willst du hinten etwas anfügen, öffne unten **Automation**, wähle die Summe und schalte **Kurve an** aus.
+- Vorlagen und Beispielsong haben wir selbst geschrieben, sie sind keinem bekannten Lied nachgebaut.
 
 ### Dateien öffnen, MIDI sichern
 - **Datei öffnen** liest eine MIDI-Datei mit der Endung .mid, .midi oder .kar. Du kannst sie auch einfach in das Fenster
@@ -687,13 +742,33 @@ Beispiel auf „Mach den Refrain am Ende doppelt“. Der Song braucht dafür Abs
 - **Übernehmen** stellt alle Spuren, Akkorde, Tempo- und Taktwechsel mit um, als ein Schritt. Lücken zwischen Abschnitten gehen mit dem Abschnitt davor mit.
 - Hast du seitdem Abschnitte umbenannt, verschoben, gelöscht oder neu angelegt, passt der Vorschlag nicht mehr. Bitte den Agenten dann um einen neuen.
 
+**Liedtext:** Mit dem Werkzeug `tonstudio_propose_lyrics` kann ein Agent einen neuen Liedtext vorschlagen, zum Beispiel auf „Schreib mir eine zweite
+Strophe“. Dein Text bleibt dabei, wie er ist.
+
+- Der Vorschlag steht im Fenster der Glühbirne, dazu als blasse Zeile unter **Produzieren** beim Liedtext.
+- Du siehst den Vergleich mit deinem jetzigen Text: neue Zeilen grün mit **+**, entfallende rot mit **−**. Lange gleiche Stellen sind zusammengefasst.
+- Gelb steht da, wenn du den Text seit dem Vorschlag geändert hast und welche Abschnitte ihren Text verlieren, weil ihre Marke fehlt.
+- **Übernehmen** ersetzt den ganzen Liedtext und speichert ihn sofort als neue Version. **Rückgängig** gilt dafür nicht: Den alten Text holst du unter
+  **Produzieren → Mit Gesang → Frühere Versionen** zurück. Der Vorschlag bleibt dabei unter „Erledigt“. Was du gerade getippt hast, wird vorher als eigene Version gespeichert.
+- Anhören lässt sich ein Liedtext nicht. Gesungen wird er erst, wenn du damit produzierst.
+
+**Mix:** Mit dem Werkzeug `tonstudio_propose_mix` kann ein Agent Lautstärke, Panorama, Stumm, Hall und Echo je Spur und Gruppe vorschlagen, dazu die
+Lautstärke der Summe, zum Beispiel auf „Mach den Bass leiser und gib der Melodie etwas Hall“. Hören kann er nicht, er urteilt nach Werten und Noten.
+
+- Der Vorschlag steht im Fenster der Glühbirne mit jedem Regler, jetzt und danach. Im **Mischpult** siehst du ihn als blasse Zeile und am Fader als
+  gestrichelten Strich. Bei mehreren gelten Zeile und Striche für den neuesten.
+- **Anhören** spielt an derselben Stelle weiter, nur mit dem neuen Mix. Noch ein Klick, und du hörst wieder deinen. Drehst du an einem Regler aus dem Vorschlag
+  oder hörst einen **Mix-Stand**, endet das Anhören. **Allein anhören** gilt hier nicht.
+- **Übernehmen** stellt nur die genannten Regler um, als ein Schritt. **Rückgängig** holt den alten Mix zurück.
+- Gelb steht da, was du seit dem Vorschlag selbst bewegt hast, welcher Regler gerade einer Kurve folgt und ob etwas auf **Solo** steht.
+
 Neue Vorschläge erscheinen von selbst nach höchstens anderthalb Minuten, sofort mit **Neu laden**. Je Song sind höchstens 20 offen, von den erledigten bleiben die letzten 50.
 Noten lassen sich nicht auf eine eingefrorene Spur übernehmen, taue sie vorher auf. Ein neuer Ablauf nimmt eingefrorene Spuren mit, beim Anhören
 spielt sie solange der Synthesizer. Während einer Aufnahme und solange Pads live spielen, geht das Anhören nicht.
 Auf kleinen Bildschirmen ohne Zeitachse stehen die Vorschläge nur im Fenster.
 
 ### Was noch nicht geht
-Agenten können noch keinen Liedtext oder Mix vorschlagen und nichts produzieren.
+Agenten können noch nichts produzieren. Effekte, Kurven, Solo und den Limiter können sie nicht vorschlagen.
 MusicXML aus und für MuseScore haben wir noch nicht ausprobiert: Gesicherte Dateien sind gegen das amtliche Schema von MusicXML 4.0 geprüft, geöffnet
 haben wir bisher nur eigene. Taktweise aufgebaute Dateien (score-timewise) gehen nicht. Der Liedtext steht nicht unter den Noten.
 Triolen erkennt das Blatt nur innerhalb eines Viertels.
@@ -779,7 +854,7 @@ Die Ansicht hat drei Spalten: links **Projekt** und **Songs**, in der Mitte die 
   als Nachfolger: Es „löst Atelier, Video-Editor und Tonstudio ab“. Clips aus dem Tonstudio erscheinen dort automatisch
   in der Bibliothek und lassen sich in Filme einbauen.
 
-*Stand: Tonstudio 0.35.0, 25.12.2026*
+*Stand: Tonstudio 0.40.0, 25.12.2026*
 
 ---
 *Quelle: In-App-Hilfe von HydraHive (Modul-Repo `tonstudio/frontend/help/de/tonstudio.md`). Korrekturen bitte dort.*
